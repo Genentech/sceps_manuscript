@@ -1,0 +1,31 @@
+TOPIC	GOBP
+1	circulatory system development, vasculature development, blood vessel development
+2	extracellular structure organization, external encapsulating structure organization, extracellular matrix organization
+3	blood vessel development, vasculature development, blood vessel morphogenesis
+4	response to stimulus, response to chemical, response to organic substance
+5	anatomical structure development, blood vessel development, developmental process
+6	immune system process, immune response, defense response
+7	response to stimulus, immune system process, response to organic substance
+8	response to stimulus, response to chemical, response to organic substance
+9	response to stimulus, response to organic substance, circulatory system development
+10	response to stress, multicellular organismal process, response to organic substance
+11	cilium movement, microtubule-based process, cilium organization
+12	immune system process, defense response, immune response
+13	response to stimulus, response to stress, response to chemical
+14	circulatory system development, anatomical structure development, anatomical structure morphogenesis
+15	immune system process, response to stress, defense response
+16	mitotic cell cycle, cell cycle process, mitotic cell cycle process
+17	response to stimulus, response to stress, response to chemical
+18	cilium movement, microtubule-based process, cilium organization
+19	immune system process, defense response, response to external stimulus
+20	immune system process, defense response, response to stress
+21	immune system process, immune response, leukocyte activation
+22	cilium movement, microtubule-based process, microtubule-based movement
+23	adaptive immune response, immune response, immune system process
+24	response to stimulus, cell migration, anatomical structure development
+25	response to stimulus, immune system process, response to organic substance
+26	response to stress, response to organic substance, response to chemical
+27	vasculature development, blood vessel development, blood vessel morphogenesis
+28	immune system process, immune response, response to stimulus
+29	response to chemical, response to stimulus, response to stress
+30	response to stress, response to stimulus, response to chemical

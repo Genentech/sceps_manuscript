@@ -1,0 +1,120 @@
+Cell Type,Term,ES,NES,NOM p-val,FDR,Tag %,Gene %,Topic,Pathway Theme
+Excitatory neuron,Neuronal System,0.27271504500312255,1.3314967743217359,0.0,0.0,102/403,14.35%,Neuronal System,Neuronal System
+Excitatory neuron,GPCR ligand binding,-0.4045100516511646,-1.540506917465695,0.0,0.0,103/408,13.15%,Signal Transduction,Signaling and Communication
+Excitatory neuron,Metabolism of amino acids and derivatives,-0.4191991341795842,-1.5897131840147332,0.0,0.0,144/332,27.84%,Metabolism,Metabolism and Homeostasis
+Excitatory neuron,Cellular response to starvation,-0.46227240507368034,-1.6243213848859714,0.0,0.0,115/150,39.31%,Cellular responses to stimuli,Development and Physiology
+Excitatory neuron,Class A/1 (Rhodopsin-like receptors),-0.4386191293114935,-1.6341877109738836,0.0,0.0,86/290,13.15%,Signal Transduction,Signaling and Communication
+Excitatory neuron,Regulation of Complement cascade,-0.5669528695698658,-1.7099661666631925,0.0,0.0,10/46,7.83%,Immune System,Immune System
+Excitatory neuron,Formation of the cornified envelope,-0.5361834178925172,-1.7361426475080275,0.0,0.0,17/75,3.01%,Developmental Biology,Development and Physiology
+Excitatory neuron,Translation,-0.46775022063796023,-1.7407952855864128,0.0,0.0,183/275,39.44%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Keratinization,-0.5298418890591181,-1.7424858694336975,0.0,0.0,23/83,7.90%,Developmental Biology,Development and Physiology
+Excitatory neuron,Peptide ligand-binding receptors,-0.4874457724639034,-1.742637358116519,0.0,0.0,56/174,13.15%,Signal Transduction,Signaling and Communication
+Excitatory neuron,Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs),-0.5124896715783048,-1.7506628564222302,0.0,0.0,40/114,16.52%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,SARS-CoV-2 modulates host translation machinery,-0.5739144766880517,-1.7723202613993883,0.0,0.0,38/49,37.81%,Disease,Other
+Excitatory neuron,Regulation of expression of SLITs and ROBOs,-0.5038558837402148,-1.7841379220354592,0.0,0.0,112/152,37.97%,Developmental Biology,Development and Physiology
+Excitatory neuron,rRNA processing,-0.4923416473305322,-1.7871187223813108,0.0,0.0,133/196,39.31%,Metabolism of RNA,Metabolism and Homeostasis
+Excitatory neuron,Major pathway of rRNA processing in the nucleolus and cytosol,-0.4998229748799576,-1.802072607253216,0.0,0.0,121/175,39.31%,Metabolism of RNA,Metabolism and Homeostasis
+Excitatory neuron,Chemokine receptors bind chemokines,-0.6096736045954846,-1.8138358110222794,0.0,0.0,21/45,7.81%,Signal Transduction,Signaling and Communication
+Excitatory neuron,Fertilization,-0.680966921447467,-1.8219729131463274,0.0,0.0,10/25,7.11%,Reproduction,Development and Physiology
+Excitatory neuron,rRNA processing in the nucleus and cytosol,-0.5027429273069192,-1.8248645443305316,0.0,0.0,129/185,39.31%,Metabolism of RNA,Metabolism and Homeostasis
+Excitatory neuron,Influenza Infection,-0.5228433022314217,-1.8397952957392283,0.0,0.0,118/154,39.31%,Disease,Other
+Excitatory neuron,GTP hydrolysis and joining of the 60S ribosomal subunit,-0.5541845125305817,-1.876473949319532,0.0,0.0,94/112,39.31%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Influenza Viral RNA Transcription and Replication,-0.5428528870955424,-1.881187030878333,0.0,0.0,108/134,39.31%,Disease,Other
+Excitatory neuron,Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC),-0.5485116651561361,-1.8835189900432086,0.0,0.0,95/115,39.31%,Metabolism of RNA,Metabolism and Homeostasis
+Excitatory neuron,Nonsense-Mediated Decay (NMD),-0.5485116651561361,-1.8835189900432086,0.0,0.0,95/115,39.31%,Metabolism of RNA,Metabolism and Homeostasis
+Excitatory neuron,Eukaryotic Translation Initiation,-0.5508538553175273,-1.8856556325283422,0.0,0.0,99/119,39.31%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Cap-dependent Translation Initiation,-0.5508538553175273,-1.8856556325283422,0.0,0.0,99/119,39.31%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,L13a-mediated translational silencing of Ceruloplasmin expression,-0.559535895795313,-1.8916710489563884,0.0,0.0,95/111,39.31%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Selenoamino acid metabolism,-0.5663853489267064,-1.917263636696605,0.0,0.0,94/108,39.31%,Metabolism,Metabolism and Homeostasis
+Excitatory neuron,SRP-dependent cotranslational protein targeting to membrane,-0.5718986006080085,-1.9251530543570092,0.0,0.0,98/111,39.31%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Formation of a pool of free 40S subunits,-0.5795057174979419,-1.9384310813463443,0.0,0.0,90/101,39.31%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Response of EIF2AK4 (GCN2) to amino acid deficiency,-0.5746379998094509,-1.9385823866723926,0.0,0.0,90/100,39.31%,Cellular responses to stimuli,Development and Physiology
+Excitatory neuron,Viral mRNA Translation,-0.5944480583952438,-1.958657674021827,0.0,0.0,85/89,39.31%,Disease,Other
+Excitatory neuron,Eukaryotic Translation Termination,-0.588949113342816,-1.958752165611937,0.0,0.0,87/93,39.31%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Selenocysteine synthesis,-0.5943422354862004,-1.9603342853785413,0.0,0.0,87/92,39.31%,Metabolism,Metabolism and Homeostasis
+Excitatory neuron,Peptide chain elongation,-0.594825934906972,-1.9631355663839074,0.0,0.0,85/89,39.31%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC),-0.5915080075322652,-1.971341916832139,0.0,0.0,90/95,39.31%,Metabolism of RNA,Metabolism and Homeostasis
+Excitatory neuron,Eukaryotic Translation Elongation,-0.5929835549815262,-1.9728879191045938,0.0,0.0,87/93,39.44%,Metabolism of proteins,Metabolism and Homeostasis
+Glia,Notch-HLH transcription pathway,0.3445636451301832,1.9035597254285295,0.0,0.0,28/28,65.60%,Gene expression (Transcription),Other
+Glia,VEGFR2 mediated cell proliferation,0.3870851153544966,1.8897694923254336,0.0,0.0,19/19,61.34%,Signal Transduction,Signaling and Communication
+Glia,Regulation of MITF-M-dependent genes involved in apoptosis,0.3928808046738542,1.7738185323224807,0.0,0.0,17/17,60.75%,Developmental Biology,Development and Physiology
+Glia,Synthesis of active ubiquitin: roles of E1 and E2 enzymes,0.3048488872893147,1.7580337506259063,0.0,0.0,27/29,59.16%,Metabolism of proteins,Metabolism and Homeostasis
+Glia,Signaling by WNT in cancer,0.2839573159703384,1.641072534283819,0.0,0.0,33/33,71.66%,Disease,Other
+Glia,RAF activation,0.2602797540094056,1.6139427449736037,0.0,0.0,34/34,74.03%,Signal Transduction,Signaling and Communication
+Glia,Aquaporin-mediated transport,0.18281788099290552,1.276249099613629,0.0,0.0,6/45,2.37%,Transport of small molecules,Cellular Processes
+Glia,GPCR ligand binding,-0.34258631025839137,-1.5422277503553896,0.0,0.0,92/309,18.88%,Signal Transduction,Signaling and Communication
+Glia,Interferon gamma signaling,-0.4136398511925453,-1.6844164740149994,0.0,0.0,44/84,31.49%,Immune System,Immune System
+Glia,Sensory Perception,-0.3785332461491124,-1.693468274392447,0.0,0.0,72/246,17.47%,Sensory Perception,Development and Physiology
+Glia,Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell,-0.4480871391349417,-1.8184990412015731,0.0,0.0,17/80,5.80%,Immune System,Immune System
+Glia,Complement cascade,-0.49295533968439037,-1.848448722721404,0.0,0.0,14/46,14.07%,Immune System,Immune System
+Glia,Formation of the cornified envelope,-0.5282373457093702,-1.9421929115630319,0.0,0.0,12/37,12.46%,Developmental Biology,Development and Physiology
+Glia,Keratinization,-0.5346685734607666,-2.017766378073092,0.0,0.0,15/42,12.46%,Developmental Biology,Development and Physiology
+Glia,Olfactory Signaling Pathway,-0.5444348933685912,-2.1437893957188705,0.0,0.0,27/62,17.47%,Sensory Perception,Development and Physiology
+Glia,Expression and translocation of olfactory receptors,-0.58574179487572,-2.2633491142420343,0.0,0.0,22/55,10.03%,Sensory Perception,Development and Physiology
+Inhibitory neuron,Interleukin-2 family signaling,0.7275043451799591,1.9847264592452165,0.0,0.0,14/39,10.39%,Immune System,Immune System
+Inhibitory neuron,Interleukin receptor SHC signaling,0.725759048842461,1.7577586167238035,0.0,0.0,10/23,15.52%,Immune System,Immune System
+Inhibitory neuron,RA biosynthesis pathway,0.7316567339442798,1.7252335234452287,0.0,0.0,9/20,9.71%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,Chemokine receptors bind chemokines,-0.6476203110944022,-1.7558207647681825,0.0,0.0,13/31,7.39%,Signal Transduction,Signaling and Communication
+Microglia-PVM,Signaling by BMP,-0.47916828201978345,-1.66265562436732,0.0,0.0,5/24,2.56%,Signal Transduction,Signaling and Communication
+Vasculature,Eukaryotic Translation Elongation,0.6950447701283449,2.344942533974601,0.0,0.0,63/90,16.24%,Metabolism of proteins,Metabolism and Homeostasis
+Vasculature,Peptide chain elongation,0.6977025301892418,2.344736626273312,0.0,0.0,63/86,17.94%,Metabolism of proteins,Metabolism and Homeostasis
+Vasculature,Viral mRNA Translation,0.6948537218773847,2.3284453669758296,0.0,0.0,72/86,25.28%,Disease,Other
+Vasculature,Selenocysteine synthesis,0.692281792909665,2.328010058082696,0.0,0.0,63/89,17.94%,Metabolism,Metabolism and Homeostasis
+Vasculature,Eukaryotic Translation Termination,0.688635008522757,2.3156536965964913,0.0,0.0,62/89,17.94%,Metabolism of proteins,Metabolism and Homeostasis
+Vasculature,Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC),0.6846889828410115,2.313091520230246,0.0,0.0,73/91,25.24%,Metabolism of RNA,Metabolism and Homeostasis
+Vasculature,Response of EIF2AK4 (GCN2) to amino acid deficiency,0.6818610486576909,2.299085559458019,0.0,0.0,62/95,16.24%,Cellular responses to stimuli,Development and Physiology
+Vasculature,Selenoamino acid metabolism,0.6661935384791053,2.2575098676850414,0.0,0.0,71/101,22.51%,Metabolism,Metabolism and Homeostasis
+Vasculature,SRP-dependent cotranslational protein targeting to membrane,0.6603154364324387,2.2547911016273456,0.0,0.0,71/108,19.08%,Metabolism of proteins,Metabolism and Homeostasis
+Vasculature,Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC),0.6521095129138432,2.2421933223595323,0.0,0.0,78/110,25.24%,Metabolism of RNA,Metabolism and Homeostasis
+Vasculature,Nonsense-Mediated Decay (NMD),0.6521095129138432,2.2421933223595323,0.0,0.0,78/110,25.24%,Metabolism of RNA,Metabolism and Homeostasis
+Vasculature,Formation of a pool of free 40S subunits,0.6633297608985302,2.2389687173956148,0.0,0.0,63/98,16.24%,Metabolism of proteins,Metabolism and Homeostasis
+Vasculature,GTP hydrolysis and joining of the 60S ribosomal subunit,0.6380974140413611,2.184062783763182,0.0,0.0,67/109,17.94%,Metabolism of proteins,Metabolism and Homeostasis
+Vasculature,Regulation of expression of SLITs and ROBOs,0.6265650328396166,2.183075274015366,0.0,0.0,92/144,25.24%,Developmental Biology,Development and Physiology
+Vasculature,L13a-mediated translational silencing of Ceruloplasmin expression,0.6376571863049442,2.18062466339484,0.0,0.0,67/108,17.94%,Metabolism of proteins,Metabolism and Homeostasis
+Vasculature,SARS-CoV-2 modulates host translation machinery,0.6964151564826885,2.1708648038203493,0.0,0.0,37/45,24.83%,Disease,Other
+Vasculature,Eukaryotic Translation Initiation,0.6272548106355617,2.1521955889101414,0.0,0.0,76/116,22.51%,Metabolism of proteins,Metabolism and Homeostasis
+Vasculature,Cap-dependent Translation Initiation,0.6272548106355617,2.1521955889101414,0.0,0.0,76/116,22.51%,Metabolism of proteins,Metabolism and Homeostasis
+Vasculature,SARS-CoV-1 modulates host translation machinery,0.7163407673393003,2.152089630444634,0.0,0.0,26/36,15.90%,Disease,Other
+Vasculature,Interferon alpha/beta signaling,0.671205306531945,2.134129094453262,0.0,0.0,30/54,14.30%,Immune System,Immune System
+Vasculature,SARS-CoV-1-host interactions,0.6179332386903519,2.066401366583884,0.0,0.0,50/83,24.83%,Disease,Other
+Vasculature,Influenza Viral RNA Transcription and Replication,0.5976839845464575,2.0661347609258525,0.0,0.0,80/131,25.28%,Disease,Other
+Vasculature,Influenza Infection,0.5867141784477304,2.045958252730532,0.0,0.0,88/150,25.28%,Disease,Other
+Vasculature,Signaling by ROBO receptors,0.5698887529263502,2.003526534633374,0.0,0.0,101/184,25.24%,Developmental Biology,Development and Physiology
+Vasculature,Major pathway of rRNA processing in the nucleolus and cytosol,0.5716669700197546,1.9955679514026454,0.0,0.0,96/161,25.24%,Metabolism of RNA,Metabolism and Homeostasis
+Vasculature,Cellular response to starvation,0.5740100239726642,1.9831542069811083,0.0,0.0,67/139,16.24%,Cellular responses to stimuli,Development and Physiology
+Vasculature,Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell,0.6588138206004572,1.953815650938699,0.0,0.0,13/33,10.03%,Immune System,Immune System
+Vasculature,Regulation of NF-kappa B signaling,0.7543422870505027,1.949341580263961,0.0,0.0,10/17,17.26%,Immune System,Immune System
+Vasculature,rRNA processing in the nucleus and cytosol,0.5542540320363343,1.9380837925418077,0.0,0.0,98/171,25.24%,Metabolism of RNA,Metabolism and Homeostasis
+Vasculature,rRNA processing,0.5501355651512925,1.9297138109772902,0.0,0.0,102/181,25.24%,Metabolism of RNA,Metabolism and Homeostasis
+Vasculature,"Formation of the ternary complex, and subsequently, the 43S complex",0.6037339482728761,1.9099485964174463,0.0,0.0,27/51,15.90%,Metabolism of proteins,Metabolism and Homeostasis
+Vasculature,Ribosomal scanning and start codon recognition,0.5838607672426515,1.884173375675935,0.0,0.0,39/58,28.81%,Metabolism of proteins,Metabolism and Homeostasis
+Vasculature,"Activation of the mRNA upon binding of the cap-binding complex and eIFs, and subsequent binding to 43S",0.5832634688839318,1.8783797966762994,0.0,0.0,40/59,28.81%,Metabolism of proteins,Metabolism and Homeostasis
+Vasculature,Translation initiation complex formation,0.5808215148260362,1.8683521759149233,0.0,0.0,39/58,28.81%,Metabolism of proteins,Metabolism and Homeostasis
+Vasculature,Translation,0.5160074188092679,1.835939684747205,0.0,0.0,152/265,31.32%,Metabolism of proteins,Metabolism and Homeostasis
+Vasculature,Metabolism of amino acids and derivatives,0.5155189300346465,1.830515259605054,0.0,0.0,117/241,25.24%,Metabolism,Metabolism and Homeostasis
+Vasculature,Modulation of host responses by IFN-stimulated genes,0.6931173294476072,1.8207216834713178,0.0,0.0,12/18,20.45%,Immune System,Immune System
+Vasculature,ER-Phagosome pathway,0.5522461894225033,1.8086661552127434,0.0,0.0,32/68,24.53%,Immune System,Immune System
+Vasculature,NOD1/2 Signaling Pathway,0.6047045127210764,1.7971814302635247,0.0,0.0,20/32,26.50%,Immune System,Immune System
+Vasculature,NOTCH2 Activation and Transmission of Signal to the Nucleus,0.6333660900627068,1.7802743821772407,0.0,0.0,10/22,12.99%,Signal Transduction,Signaling and Communication
+Vasculature,SARS-CoV-2-host interactions,0.49939029691754877,1.744702069387847,0.0,0.0,90/159,32.95%,Disease,Other
+Vasculature,Antigen processing-Cross presentation,0.5264518589083388,1.744313154169851,0.0,0.0,30/75,18.79%,Immune System,Immune System
+Vasculature,SARS-CoV-1 Infection,0.505568260939948,1.7440486099490924,0.0,0.0,58/124,24.83%,Disease,Other
+Vasculature,Fanconi Anemia Pathway,0.610021484976829,1.6507177967298332,0.0,0.0,8/21,14.45%,DNA Repair,Cellular Processes
+Vasculature,MyD88:MAL(TIRAP) cascade initiated on plasma membrane,0.4895178314836435,1.648763537496987,0.0,0.0,38/89,26.78%,Immune System,Immune System
+Vasculature,Toll Like Receptor TLR6:TLR2 Cascade,0.4895178314836435,1.648763537496987,0.0,0.0,38/89,26.78%,Immune System,Immune System
+Vasculature,Toll Like Receptor 2 (TLR2) Cascade,0.4895178314836435,1.648763537496987,0.0,0.0,38/89,26.78%,Immune System,Immune System
+Vasculature,Toll Like Receptor TLR1:TLR2 Cascade,0.4895178314836435,1.648763537496987,0.0,0.0,38/89,26.78%,Immune System,Immune System
+Vasculature,Interferon Signaling,0.46010004811536986,1.6167203929194143,0.0,0.0,82/202,25.41%,Immune System,Immune System
+Vasculature,RUNX1 regulates transcription of genes involved in differentiation of HSCs,0.5041453163895175,1.6079328825280508,0.0,0.0,19/51,24.53%,Gene expression (Transcription),Other
+Vasculature,Toll Like Receptor 4 (TLR4) Cascade,0.467717077052545,1.6021509226611461,0.0,0.0,45/110,28.00%,Immune System,Immune System
+Vasculature,TRIF (TICAM1)-mediated TLR4 signaling,0.4699288100966458,1.5866901773150675,0.0,0.0,39/95,28.00%,Immune System,Immune System
+Vasculature,MyD88-independent TLR4 cascade,0.4699288100966458,1.5866901773150675,0.0,0.0,39/95,28.00%,Immune System,Immune System
+Vasculature,Axon guidance,0.4362442279472685,1.5800763926030348,0.0,0.0,167/441,24.53%,Developmental Biology,Development and Physiology
+Vasculature,Nervous system development,0.4317779222342649,1.5649642635055567,0.0,0.0,170/458,24.53%,Developmental Biology,Development and Physiology
+Vasculature,Toll-like Receptor Cascades,0.45522152144859396,1.5644147121445833,0.0,0.0,51/124,28.00%,Immune System,Immune System
+Vasculature,Interleukin-1 signaling,0.46584383660317447,1.5559997516130317,0.0,0.0,37/88,28.00%,Immune System,Immune System
+Vasculature,SARS-CoV-2 Infection,0.4145752754810209,1.4754490727048655,0.0,0.0,127/248,35.55%,Disease,Other
+Vasculature,SARS-CoV Infections,0.3948947224950832,1.4192896862781064,0.0,0.0,152/346,32.95%,Disease,Other
+Vasculature,Asparagine N-linked glycosylation,0.39072829421832744,1.3862422557448255,0.0,0.0,106/267,29.31%,Metabolism of proteins,Metabolism and Homeostasis
+Vasculature,Signaling by Interleukins,0.38661807852833036,1.3752708278269778,0.0,0.0,110/293,28.25%,Immune System,Immune System
+Vasculature,Defective B3GAT3 causes JDSSDHD,-0.46783969544838006,-1.664344710110538,0.0,0.0,6/16,13.86%,Disease,Other

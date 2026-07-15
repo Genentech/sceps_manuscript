@@ -1,0 +1,41 @@
+GEP,Assigned Theme/Category
+1,Energy Production and Metabolism
+2,Energy Production and Metabolism
+3,Protein Synthesis and Gene Expression
+4,Protein Synthesis and Gene Expression
+5,Protein Synthesis and Gene Expression
+6,Energy Production and Metabolism
+7,Energy Production and Metabolism
+8,Cellular Structure and Organization
+9,Signal Transduction and Sensory Perception
+10,Signal Transduction and Sensory Perception
+11,Signal Transduction and Sensory Perception
+12,Protein Synthesis and Gene Expression
+13,Immune System and Defense Response
+14,Cellular Structure and Organization
+15,Protein Synthesis and Gene Expression
+16,Cellular Structure and Organization
+17,Immune System and Defense Response
+18,Development and Differentiation
+19,Development and Differentiation
+20,Development and Differentiation
+21,Cellular Structure and Organization
+22,Development and Differentiation
+23,Development and Differentiation
+24,Protein Synthesis and Gene Expression
+25,Development and Differentiation
+26,Cellular Structure and Organization
+27,Protein Synthesis and Gene Expression
+28,Immune System and Defense Response
+29,Protein Synthesis and Gene Expression
+30,Immune System and Defense Response
+31,Development and Differentiation
+32,Cellular Structure and Organization
+33,Cellular Structure and Organization
+34,Immune System and Defense Response
+35,Development and Differentiation
+36,Development and Differentiation
+37,Signal Transduction and Sensory Perception
+38,Energy Production and Metabolism
+39,Signal Transduction and Sensory Perception
+40,Signal Transduction and Sensory Perception

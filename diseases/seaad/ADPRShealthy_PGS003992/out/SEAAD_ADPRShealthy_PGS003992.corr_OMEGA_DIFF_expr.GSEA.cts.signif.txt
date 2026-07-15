@@ -1,0 +1,280 @@
+Cell Type,Term,ES,NES,NOM p-val,FDR,Tag %,Gene %,Topic,Pathway Theme
+Excitatory neuron,Eukaryotic Translation Elongation,0.8024291570109968,3.0869639572987597,0.0,0.0,71/93,10.94%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Peptide chain elongation,0.8018970537698279,3.0521921413704627,0.0,0.0,69/89,10.94%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,SRP-dependent cotranslational protein targeting to membrane,0.7575584345475885,3.023213531612108,0.0,0.0,81/111,15.61%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Viral mRNA Translation,0.7963660004785815,3.019299604848918,0.0,0.0,67/89,10.94%,Disease,Other
+Excitatory neuron,Eukaryotic Translation Termination,0.7855996151921227,3.0071906251217153,0.0,0.0,67/93,10.94%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC),0.7848724002049521,3.0046751769131466,0.0,0.0,69/95,10.94%,Metabolism of RNA,Metabolism and Homeostasis
+Excitatory neuron,GTP hydrolysis and joining of the 60S ribosomal subunit,0.7583395332824941,2.9894244268852592,0.0,0.0,80/112,15.61%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Selenoamino acid metabolism,0.7623030455443964,2.9883788644900586,0.0,0.0,69/108,10.94%,Metabolism,Metabolism and Homeostasis
+Excitatory neuron,Selenocysteine synthesis,0.7854941235741693,2.985400283329554,0.0,0.0,67/92,10.94%,Metabolism,Metabolism and Homeostasis
+Excitatory neuron,L13a-mediated translational silencing of Ceruloplasmin expression,0.7577510885698278,2.980894249867663,0.0,0.0,79/111,15.61%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Formation of a pool of free 40S subunits,0.7734491264241544,2.9801762625014483,0.0,0.0,68/101,10.94%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Response of EIF2AK4 (GCN2) to amino acid deficiency,0.7645446196930665,2.972628202704312,0.0,0.0,76/100,15.61%,Cellular responses to stimuli,Development and Physiology
+Excitatory neuron,Cap-dependent Translation Initiation,0.74384858740034,2.9711812673953264,0.0,0.0,85/119,16.58%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Eukaryotic Translation Initiation,0.74384858740034,2.9711812673953264,0.0,0.0,85/119,16.58%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC),0.7350025524867702,2.9014121315101113,0.0,0.0,78/115,15.61%,Metabolism of RNA,Metabolism and Homeostasis
+Excitatory neuron,Nonsense-Mediated Decay (NMD),0.7350025524867702,2.9014121315101113,0.0,0.0,78/115,15.61%,Metabolism of RNA,Metabolism and Homeostasis
+Excitatory neuron,Regulation of expression of SLITs and ROBOs,0.7064761072080118,2.8888430896355652,0.0,0.0,98/152,16.58%,Developmental Biology,Development and Physiology
+Excitatory neuron,Influenza Viral RNA Transcription and Replication,0.6978894028582844,2.8016400105281716,0.0,0.0,80/134,15.61%,Disease,Other
+Excitatory neuron,Major pathway of rRNA processing in the nucleolus and cytosol,0.6647906748434798,2.783935844921013,0.0,0.0,85/175,16.46%,Metabolism of RNA,Metabolism and Homeostasis
+Excitatory neuron,rRNA processing in the nucleus and cytosol,0.6593725616884243,2.769825388093829,0.0,0.0,96/185,19.58%,Metabolism of RNA,Metabolism and Homeostasis
+Excitatory neuron,rRNA processing,0.6519971277745212,2.76338559115822,0.0,0.0,99/196,19.58%,Metabolism of RNA,Metabolism and Homeostasis
+Excitatory neuron,Influenza Infection,0.6749437757394467,2.7615793796105526,0.0,0.0,83/154,15.61%,Disease,Other
+Excitatory neuron,Cellular response to starvation,0.6685179102051112,2.760853463538998,0.0,0.0,83/150,11.01%,Cellular responses to stimuli,Development and Physiology
+Excitatory neuron,Translation,0.6144684394518708,2.7245413623864896,0.0,0.0,149/275,22.01%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Signaling by ROBO receptors,0.6069082963409972,2.5681993421556326,0.0,0.0,105/196,16.58%,Developmental Biology,Development and Physiology
+Excitatory neuron,Translation initiation complex formation,0.7188026972719721,2.546528626321506,0.0,0.0,39/58,19.76%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Ribosomal scanning and start codon recognition,0.7188899397606596,2.5349761613900403,0.0,0.0,39/58,19.76%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,SARS-CoV-1 modulates host translation machinery,0.8019210490112034,2.534470449672738,0.0,0.0,29/36,13.53%,Disease,Other
+Excitatory neuron,"Activation of the mRNA upon binding of the cap-binding complex and eIFs, and subsequent binding to 43S",0.7119265532707097,2.5249420285997095,0.0,0.0,39/59,19.76%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,"Formation of the ternary complex, and subsequently, the 43S complex",0.7265010283983249,2.4910518713844905,0.0,0.0,35/51,19.76%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Respiratory electron transport,0.6017337251093856,2.481957098081213,0.0,0.0,70/142,18.39%,Metabolism,Metabolism and Homeostasis
+Excitatory neuron,SARS-CoV-2 modulates host translation machinery,0.7254580770602824,2.458469594842453,0.0,0.0,36/49,20.17%,Disease,Other
+Excitatory neuron,Complex I biogenesis,0.6897670805639822,2.4561321615323566,0.0,0.0,34/59,17.69%,Metabolism,Metabolism and Homeostasis
+Excitatory neuron,Metabolism of amino acids and derivatives,0.5436628561703482,2.4549895834955775,0.0,0.0,126/332,15.99%,Metabolism,Metabolism and Homeostasis
+Excitatory neuron,Aerobic respiration and respiratory electron transport,0.5371066061417703,2.3348569198639155,0.0,0.0,92/219,19.06%,Metabolism,Metabolism and Homeostasis
+Excitatory neuron,Prefoldin mediated transfer of substrate  to CCT/TriC,0.7210021076152123,2.1775701452206375,0.0,0.0,15/27,14.42%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,SARS-CoV-1-host interactions,0.5614626047018466,2.175092781095429,0.0,0.0,37/93,10.32%,Disease,Other
+Excitatory neuron,AUF1 (hnRNP D0) binds and destabilizes mRNA,0.640643397820058,2.1076909147710254,0.0,0.0,27/41,25.40%,Metabolism of RNA,Metabolism and Homeostasis
+Excitatory neuron,APC:Cdc20 mediated degradation of cell cycle proteins prior to satisfation of the cell cycle checkpoint,0.5788934220328611,2.0736242756359164,0.0,0.0,40/60,31.98%,Cell Cycle,Cellular Processes
+Excitatory neuron,APC/C:Cdc20 mediated degradation of mitotic proteins,0.575506922065753,2.0733830074026085,0.0,0.0,41/62,31.98%,Cell Cycle,Cellular Processes
+Excitatory neuron,Activation of APC/C and APC/C:Cdc20 mediated degradation of mitotic proteins,0.5714832124205366,2.0686190538767706,0.0,0.0,34/63,25.40%,Cell Cycle,Cellular Processes
+Excitatory neuron,Cooperation of Prefoldin and TriC/CCT  in actin and tubulin folding,0.6705504847347873,2.066771708802705,0.0,0.0,16/31,14.42%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,RHO GTPases activate IQGAPs,0.68368917951885,2.0621196245095654,0.0,0.0,10/29,3.35%,Signal Transduction,Signaling and Communication
+Excitatory neuron,Cdc20:Phospho-APC/C mediated degradation of Cyclin A,0.5795143008894676,2.0609231340301797,0.0,0.0,40/59,31.98%,Cell Cycle,Cellular Processes
+Excitatory neuron,Negative regulation of NOTCH4 signaling,0.6173355305943253,2.0601468308893507,0.0,0.0,24/43,25.40%,Signal Transduction,Signaling and Communication
+Excitatory neuron,APC/C:Cdc20 mediated degradation of Securin,0.58954498784486,2.051837354755727,0.0,0.0,31/54,25.40%,Cell Cycle,Cellular Processes
+Excitatory neuron,PINK1-PRKN Mediated Mitophagy,0.6669198851962754,2.050220661746864,0.0,0.0,19/29,20.92%,Autophagy,Cellular Processes
+Excitatory neuron,Aggrephagy,0.6292604433221095,2.0499934695028106,0.0,0.0,13/39,5.39%,Autophagy,Cellular Processes
+Excitatory neuron,The role of GTSE1 in G2/M progression after G2 checkpoint,0.5716383701175751,2.0447428625385924,0.0,0.0,27/62,17.48%,Cell Cycle,Cellular Processes
+Excitatory neuron,FBXL7 down-regulates AURKA during mitotic entry and in early mitosis,0.6237712145215366,2.0435105607839485,0.0,0.0,29/41,29.59%,Cell Cycle,Cellular Processes
+Excitatory neuron,Mitochondrial translation,0.52433826291754,2.0401998194240334,0.0,0.0,62/97,33.27%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,SCF(Skp2)-mediated degradation of p27/p21,0.5936162575011887,2.0330037923569644,0.0,0.0,30/49,29.59%,Cell Cycle,Cellular Processes
+Excitatory neuron,Mitophagy,0.6356238836178912,2.0312915620514245,0.0,0.0,23/36,20.92%,Autophagy,Cellular Processes
+Excitatory neuron,Iron uptake and transport,0.5695170964772508,2.0182568508567877,0.0,0.0,22/57,11.90%,Transport of small molecules,Cellular Processes
+Excitatory neuron,Hh mutants are degraded by ERAD,0.6083436684675516,2.015453286355187,0.0,0.0,29/42,31.36%,Disease,Other
+Excitatory neuron,Vif-mediated degradation of APOBEC3G,0.6218324873488064,2.0135977945787986,0.0,0.0,26/38,29.59%,Disease,Other
+Excitatory neuron,Mitochondrial ribosome-associated quality control,0.5239330394811708,2.011720830628557,0.0,0.0,58/87,33.27%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Complex IV assembly,0.602497530229875,2.008747473349744,0.0,0.0,23/44,19.63%,Metabolism,Metabolism and Homeostasis
+Excitatory neuron,Defective CFTR causes cystic fibrosis,0.592593242398068,2.008730687633299,0.0,0.0,31/47,31.36%,Disease,Other
+Excitatory neuron,Mitochondrial translation termination,0.5227004614041589,2.0037325086303555,0.0,0.0,57/88,33.06%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Metabolism of polyamines,0.5951143494734724,2.0020141064013925,0.0,0.0,28/44,29.59%,Metabolism,Metabolism and Homeostasis
+Excitatory neuron,Regulation of activated PAK-2p34 by proteasome mediated degradation,0.6291144282139776,1.9986237039556265,0.0,0.0,25/36,29.59%,Programmed Cell Death,Cellular Processes
+Excitatory neuron,Autodegradation of Cdh1 by Cdh1:APC/C,0.5754041984289568,1.9967491159372748,0.0,0.0,30/53,25.40%,Cell Cycle,Cellular Processes
+Excitatory neuron,Regulation of MITF-M-dependent genes involved in lysosome biogenesis and autophagy,0.744604686558511,1.9920100779556298,0.0,0.0,11/16,11.01%,Developmental Biology,Development and Physiology
+Excitatory neuron,Formation of tubulin folding intermediates by CCT/TriC,0.6767376827459242,1.989859912204055,0.0,0.0,13/24,14.42%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Mitochondrial translation elongation,0.5198871412281455,1.9888466887952871,0.0,0.0,56/87,33.06%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Mitochondrial translation initiation,0.5197080820776699,1.988544217639572,0.0,0.0,56/87,33.06%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,CDK-mediated phosphorylation and removal of Cdc6,0.5508810389815284,1.9664818021525692,0.0,0.0,32/59,25.40%,DNA Replication,Cellular Processes
+Excitatory neuron,Ubiquitin-dependent degradation of Cyclin D,0.605625149220099,1.9658045134305697,0.0,0.0,25/38,29.59%,Cell Cycle,Cellular Processes
+Excitatory neuron,ER-Phagosome pathway,0.5260067054953378,1.9611053925156288,0.0,0.0,44/77,29.59%,Immune System,Immune System
+Excitatory neuron,Chaperone Mediated Autophagy,0.7059024779576734,1.9586588087421375,0.0,0.0,9/21,5.85%,Autophagy,Cellular Processes
+Excitatory neuron,SARS-CoV-1 Infection,0.4816289942210931,1.9584743582887938,0.0,0.0,52/138,16.60%,Disease,Other
+Excitatory neuron,p53-Independent G1/S DNA Damage Checkpoint,0.5877754821946457,1.9499091588382935,0.0,0.0,26/43,25.40%,Cell Cycle,Cellular Processes
+Excitatory neuron,Ubiquitin-Mediated Degradation of Phosphorylated Cdc25A,0.5877754821946457,1.9499091588382935,0.0,0.0,26/43,25.40%,Cell Cycle,Cellular Processes
+Excitatory neuron,Regulation of ornithine decarboxylase (ODC),0.6048422785684612,1.9446052787006562,0.0,0.0,26/37,29.59%,Metabolism,Metabolism and Homeostasis
+Excitatory neuron,Selective autophagy,0.5168374839838178,1.9435398710745952,0.0018281535648994515,0.0443556640997226,31/82,16.41%,Autophagy,Cellular Processes
+Excitatory neuron,ABC transporter disorders,0.5397256227166881,1.9285239184057394,0.0,0.0,41/64,31.98%,Disease,Other
+Excitatory neuron,Regulation of APC/C activators between G1/S and early anaphase,0.5272775979638236,1.917852048772029,0.0,0.0,34/67,25.40%,Cell Cycle,Cellular Processes
+Excitatory neuron,Vpu mediated degradation of CD4,0.5962639549065902,1.9162439113059024,0.0,0.0,24/38,25.40%,Disease,Other
+Excitatory neuron,Autodegradation of the E3 ubiquitin ligase COP1,0.5966264305790234,1.9112480966422096,0.0,0.0,25/37,29.59%,Cell Cycle,Cellular Processes
+Excitatory neuron,Switching of origins to a post-replicative state,0.5114085965556213,1.9038148144519969,0.0,0.0,37/78,25.40%,DNA Replication,Cellular Processes
+Excitatory neuron,Orc1 removal from chromatin,0.5417192006394046,1.8936081822099708,0.0019230769230769232,0.04569018795215763,36/57,32.30%,DNA Replication,Cellular Processes
+Excitatory neuron,Degradation of CRY and PER proteins,0.5672399495587622,1.8923313209042718,0.0,0.0,29/47,29.59%,Circadian clock,Development and Physiology
+Excitatory neuron,Gene and protein expression by JAK-STAT signaling after Interleukin-12 stimulation,0.6013706000621758,1.8911853393064726,0.0,0.0,14/37,16.20%,Immune System,Immune System
+Excitatory neuron,APC/C:Cdc20 mediated degradation of Cyclin B,0.6297897726267173,1.8847657074369408,0.0,0.0,13/24,22.03%,Cell Cycle,Cellular Processes
+Excitatory neuron,Degradation of DVL,0.5636947592953838,1.8779948809442193,0.0,0.0,24/43,25.40%,Signal Transduction,Signaling and Communication
+Excitatory neuron,Asymmetric localization of PCP proteins,0.5430540333546388,1.872454595871048,0.0,0.0,28/50,25.40%,Signal Transduction,Signaling and Communication
+Excitatory neuron,SARS-CoV-2-host interactions,0.43905100782519363,1.860773753429109,0.0,0.0,73/184,22.93%,Disease,Other
+Excitatory neuron,GSK3B and BTRC:CUL1-mediated-degradation of NFE2L2,0.5667721934934327,1.8604152136344172,0.0,0.0,24/41,25.40%,Cellular responses to stimuli,Development and Physiology
+Excitatory neuron,SCF-beta-TrCP mediated degradation of Emi1,0.5644439963367773,1.8600088527028142,0.0,0.0,23/41,25.40%,Cell Cycle,Cellular Processes
+Excitatory neuron,Assembly of the pre-replicative complex,0.5091333347174923,1.8520978454759696,0.0,0.0,40/73,30.04%,DNA Replication,Cellular Processes
+Excitatory neuron,Intraflagellar transport,0.539697731930797,1.8474324894608185,0.0,0.0,9/46,4.90%,Organelle biogenesis and maintenance,Cellular Processes
+Excitatory neuron,Regulation of RUNX3 expression and activity,0.5623295651494971,1.8465934868676217,0.0,0.0,24/44,25.40%,Gene expression (Transcription),Other
+Excitatory neuron,Interleukin-12 signaling,0.5528730503589954,1.837050746851407,0.0,0.0,13/46,10.50%,Immune System,Immune System
+Excitatory neuron,Macroautophagy,0.4514492766649202,1.8321732124197938,0.0,0.0,56/136,22.71%,Autophagy,Cellular Processes
+Excitatory neuron,DNA Damage Recognition in GG-NER,0.5592869623609082,1.817730298144466,0.0,0.0,17/38,21.58%,DNA Repair,Cellular Processes
+Excitatory neuron,DNA Replication Pre-Initiation,0.48144315295711465,1.8157685933020136,0.0,0.0,40/90,25.40%,DNA Replication,Cellular Processes
+Excitatory neuron,Regulation of Apoptosis,0.561335772165656,1.8128451416986198,0.0019267822736030828,0.04569018795215763,27/39,31.36%,Programmed Cell Death,Cellular Processes
+Excitatory neuron,Mitochondrial protein import,0.5099625125704206,1.8090910153635977,0.0,0.0,20/60,14.51%,Protein localization,Cellular Processes
+Excitatory neuron,Stabilization of p53,0.5486976014717572,1.8083032753341604,0.0,0.0,22/42,25.40%,Cell Cycle,Cellular Processes
+Excitatory neuron,Cyclin E associated events during G1/S transition,0.49094968174425657,1.8062837782777055,0.0,0.0,31/72,26.15%,Cell Cycle,Cellular Processes
+Excitatory neuron,G1/S DNA Damage Checkpoints,0.5072218067728339,1.804034992919832,0.0,0.0,30/58,26.15%,Cell Cycle,Cellular Processes
+Excitatory neuron,Autophagy,0.4381336636279665,1.8024556144112747,0.0,0.0,59/151,22.21%,Autophagy,Cellular Processes
+Excitatory neuron,Proteasome assembly,0.5303414628733562,1.8022286633899238,0.0,0.0,31/50,32.40%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Hedgehog ligand biogenesis,0.519896656811549,1.793732510833757,0.0,0.0,32/51,31.36%,Signal Transduction,Signaling and Communication
+Excitatory neuron,APC-Cdc20 mediated degradation of Nek2A,0.5915115996559847,1.7872036799615165,0.0,0.0,13/26,22.03%,Cell Cycle,Cellular Processes
+Excitatory neuron,Degradation of AXIN,0.5428041745698972,1.781321853309829,0.0019569471624266144,0.04623103747627385,23/41,25.40%,Signal Transduction,Signaling and Communication
+Excitatory neuron,Protein localization,0.4261635718031659,1.7790599170423174,0.0,0.0,40/157,15.29%,Protein localization,Cellular Processes
+Excitatory neuron,HSP90 chaperone cycle for steroid hormone receptors (SHR) in the presence of ligand,0.5124515958342069,1.7780478028491333,0.0,0.0,15/54,8.54%,Cellular responses to stimuli,Development and Physiology
+Excitatory neuron,p53-Dependent G1 DNA Damage Response,0.5179934376070173,1.7777857235357968,0.0,0.0,29/51,29.59%,Cell Cycle,Cellular Processes
+Excitatory neuron,p53-Dependent G1/S DNA damage checkpoint,0.5179934376070173,1.7777857235357968,0.0,0.0,29/51,29.59%,Cell Cycle,Cellular Processes
+Excitatory neuron,Regulation of CDH1 Function,0.5060790595774536,1.7751698510626581,0.0,0.0,25/58,17.48%,Cell-Cell communication,Signaling and Communication
+Excitatory neuron,APC/C:Cdh1 mediated degradation of Cdc20 and other APC/C:Cdh1 targeted proteins in late mitosis/early G1,0.49508791109258776,1.7718553562103796,0.0018050541516245488,0.043964962359723504,31/60,25.40%,Cell Cycle,Cellular Processes
+Excitatory neuron,Mitochondrial protein degradation,0.47240001631907785,1.7712580625079832,0.0,0.0,45/82,31.54%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Regulation of mitotic cell cycle,0.4742295497500807,1.768640236742237,0.0,0.0,36/74,25.40%,Cell Cycle,Cellular Processes
+Excitatory neuron,APC/C-mediated degradation of cell cycle proteins,0.4742295497500807,1.768640236742237,0.0,0.0,36/74,25.40%,Cell Cycle,Cellular Processes
+Excitatory neuron,Cyclin A:Cdk2-associated events at S phase entry,0.47749391105415234,1.7654870072890771,0.0019157088122605363,0.04569018795215763,31/74,26.15%,Cell Cycle,Cellular Processes
+Excitatory neuron,rRNA modification in the nucleus and cytosol,0.5166663054629661,1.763490902662665,0.0,0.0,24/54,27.62%,Metabolism of RNA,Metabolism and Homeostasis
+Excitatory neuron,Downstream signaling events of B Cell Receptor (BCR),0.4854025137299625,1.7606266833267221,0.0,0.0,30/67,20.87%,Immune System,Immune System
+Excitatory neuron,Translocation of SLC2A4 (GLUT4) to the plasma membrane,0.4851220742599633,1.7602852419950954,0.0017331022530329288,0.042709076698270294,16/68,4.80%,Vesicle-mediated transport,Cellular Processes
+Excitatory neuron,Activation of NF-kappaB in B cells,0.5064508423781646,1.7534761653753776,0.0019157088122605363,0.04569018795215763,27/53,25.40%,Immune System,Immune System
+Excitatory neuron,Expression and translocation of olfactory receptors,0.4149110090410245,1.74850443097891,0.0,0.0,60/193,11.42%,Sensory Perception,Development and Physiology
+Excitatory neuron,NIK-->noncanonical NF-kB signaling,0.52462112113218,1.7389378980125998,0.0,0.0,25/45,25.40%,Immune System,Immune System
+Excitatory neuron,Dectin-1 mediated noncanonical NF-kB signaling,0.514456993212747,1.7309732468635153,0.0,0.0,21/48,17.90%,Immune System,Immune System
+Excitatory neuron,Hh mutants abrogate ligand secretion,0.5171919161997485,1.7308084071034264,0.0,0.0,24/45,25.40%,Disease,Other
+Excitatory neuron,Synthesis of DNA,0.43983945723891255,1.7279705634092373,0.0,0.0,44/107,25.40%,DNA Replication,Cellular Processes
+Excitatory neuron,DNA Replication,0.4302808252374869,1.7259021704503088,0.0,0.0,49/124,25.40%,DNA Replication,Cellular Processes
+Excitatory neuron,Degradation of CDH1,0.5065812492156062,1.7231946369417321,0.0018867924528301887,0.04542760066507627,28/51,25.40%,Cell-Cell communication,Signaling and Communication
+Excitatory neuron,Olfactory Signaling Pathway,0.4039617209058448,1.7055698623560935,0.0,0.0,60/200,11.42%,Sensory Perception,Development and Physiology
+Excitatory neuron,GLI3 is processed to GLI3R by the proteasome,0.5089612759446996,1.6971907147409138,0.0,0.0,24/45,25.40%,Signal Transduction,Signaling and Communication
+Excitatory neuron,Downstream TCR signaling,0.45852225399616287,1.6967158186827942,0.0,0.0,34/80,25.40%,Immune System,Immune System
+Excitatory neuron,ABC-family proteins mediated transport,0.45213797097997,1.6945046186126447,0.0,0.0,46/89,31.98%,Transport of small molecules,Cellular Processes
+Excitatory neuron,G1/S Transition,0.42226972581866035,1.679621509626803,0.0,0.0,50/120,30.04%,Cell Cycle,Cellular Processes
+Excitatory neuron,FCERI mediated NF-kB activation,0.45670487912224483,1.6509979296444688,0.0018867924528301887,0.04542760066507627,29/67,25.40%,Immune System,Immune System
+Excitatory neuron,Regulation of mRNA stability by proteins that bind AU-rich elements,0.43502469263499194,1.61723267550585,0.0,0.0,34/75,25.40%,Metabolism of RNA,Metabolism and Homeostasis
+Excitatory neuron,Recruitment of NuMA to mitotic centrosomes,0.41083024053386064,1.5808182070932078,0.0,0.0,13/91,5.12%,Cell Cycle,Cellular Processes
+Excitatory neuron,G2/M Transition,0.3677201191267359,1.5610652613822427,0.0017667844522968198,0.04320028598534325,81/184,32.09%,Cell Cycle,Cellular Processes
+Excitatory neuron,SARS-CoV-2 Infection,0.343641968548894,1.5297060740602573,0.0,0.0,87/283,22.23%,Disease,Other
+Excitatory neuron,Sensory Perception,0.33046124893105,1.51107434243579,0.0,0.0,88/404,11.56%,Sensory Perception,Development and Physiology
+Excitatory neuron,Separation of Sister Chromatids,0.35870742858883137,1.5006958289857393,0.0017452006980802793,0.04283922338568936,75/169,29.59%,Cell Cycle,Cellular Processes
+Excitatory neuron,SARS-CoV Infections,0.2944520277066782,1.3618929517611258,0.0,0.0,112/397,22.23%,Disease,Other
+Excitatory neuron,Chromatin modifying enzymes,-0.3353410303019166,-1.4552168691554326,0.0,0.0,63/197,20.63%,Chromatin organization,Cellular Processes
+Excitatory neuron,RHOA GTPase cycle,-0.35917798306758,-1.501485260525316,0.0,0.0,52/145,23.85%,Signal Transduction,Signaling and Communication
+Excitatory neuron,RAC1 GTPase cycle,-0.35723289611827636,-1.544647452827386,0.0,0.0,61/180,20.88%,Signal Transduction,Signaling and Communication
+Excitatory neuron,CDC42 GTPase cycle,-0.3647016919223227,-1.5512648111088685,0.0021551724137931034,0.048541589420343596,58/153,23.31%,Signal Transduction,Signaling and Communication
+Excitatory neuron,Transcriptional regulation of white adipocyte differentiation,-0.4237497430211393,-1.6067148483200953,0.0,0.0,27/82,16.43%,Developmental Biology,Development and Physiology
+Excitatory neuron,Adipogenesis,-0.40598087931658594,-1.6137617545056604,0.002074688796680498,0.04775584028696062,40/107,20.77%,Developmental Biology,Development and Physiology
+Excitatory neuron,RHOB GTPase cycle,-0.43701267246694325,-1.6345084138391142,0.002145922746781116,0.04850711705313861,23/68,16.62%,Signal Transduction,Signaling and Communication
+Excitatory neuron,Transcriptional Regulation by MECP2,-0.4569577834435858,-1.6589704002585808,0.002074688796680498,0.04775584028696062,18/61,11.48%,Gene expression (Transcription),Other
+Excitatory neuron,PKMTs methylate histone lysines,-0.5154297856610547,-1.6991850464627292,0.001976284584980237,0.046513004988823256,14/38,19.49%,Chromatin organization,Cellular Processes
+Excitatory neuron,Transmission across Chemical Synapses,-0.38528358307721666,-1.7372656438280896,0.0,0.0,77/264,15.20%,Neuronal System,Neuronal System
+Excitatory neuron,Pre-NOTCH Transcription and Translation,-0.5437990712004828,-1.7412377044046943,0.002070393374741201,0.04775584028696062,21/35,29.60%,Signal Transduction,Signaling and Communication
+Excitatory neuron,Opioid Signalling,-0.4553736089547024,-1.7429637667173243,0.0,0.0,31/88,18.83%,Signal Transduction,Signaling and Communication
+Excitatory neuron,Neurotransmitter receptors and postsynaptic signal transmission,-0.3978992794942089,-1.7580073502675548,0.0,0.0,71/201,17.75%,Neuronal System,Neuronal System
+Excitatory neuron,Receptor-type tyrosine-protein phosphatases,-0.6371228751436576,-1.81806056619848,0.0,0.0,10/20,17.12%,Neuronal System,Neuronal System
+Excitatory neuron,Phase 4 - resting membrane potential,-0.6828621822806168,-1.8303334785712602,0.0,0.0,8/18,16.56%,Muscle contraction,Development and Physiology
+Excitatory neuron,G-protein mediated events,-0.5195939806401051,-1.832348007134504,0.002109704641350211,0.048033999877698276,23/52,18.48%,Signal Transduction,Signaling and Communication
+Excitatory neuron,Nephrin family interactions,-0.6353301522823896,-1.849157625199241,0.00211864406779661,0.048063391054274006,7/22,8.37%,Cell-Cell communication,Signaling and Communication
+Excitatory neuron,Potassium Channels,-0.48066869550727737,-1.881439462683415,0.0,0.0,31/100,11.88%,Neuronal System,Neuronal System
+Excitatory neuron,Synaptic adhesion-like molecules,-0.7450714566510037,-2.106146445475464,0.0,0.0,14/21,14.23%,Neuronal System,Neuronal System
+Excitatory neuron,Neuronal System,-0.46459916660303624,-2.191412944664055,0.0,0.0,123/403,11.96%,Neuronal System,Neuronal System
+Excitatory neuron,Neurexins and neuroligins,-0.7347894904677511,-2.6370644455315118,0.0,0.0,32/57,11.23%,Neuronal System,Neuronal System
+Excitatory neuron,Protein-protein interactions at synapses,-0.6983125551434093,-2.714713367127609,0.0,0.0,47/88,13.27%,Neuronal System,Neuronal System
+Glia,The canonical retinoid cycle in rods (twilight vision),0.7242356361142723,1.7599807612232459,0.001658374792703151,0.04102845353286064,11/19,11.50%,Sensory Perception,Development and Physiology
+Inhibitory neuron,Response of EIF2AK4 (GCN2) to amino acid deficiency,0.49270812696898575,5.039082010756255,0.0,0.0,85/99,24.02%,Cellular responses to stimuli,Development and Physiology
+Inhibitory neuron,Peptide chain elongation,0.6067675535974368,4.7412205144521185,0.0,0.0,79/88,19.62%,Metabolism of proteins,Metabolism and Homeostasis
+Inhibitory neuron,Eukaryotic Translation Elongation,0.5800165515416119,4.688918484629239,0.0,0.0,81/92,19.62%,Metabolism of proteins,Metabolism and Homeostasis
+Inhibitory neuron,SARS-CoV-1 modulates host translation machinery,0.665529926605371,4.244534684484674,0.0,0.0,33/36,19.62%,Disease,Other
+Inhibitory neuron,Viral mRNA Translation,0.5669472551565861,4.230509269101747,0.0,0.0,77/88,19.62%,Disease,Other
+Inhibitory neuron,Selenocysteine synthesis,0.5378306672324276,4.076744113739824,0.0,0.0,78/91,19.62%,Metabolism,Metabolism and Homeostasis
+Inhibitory neuron,GTP hydrolysis and joining of the 60S ribosomal subunit,0.4010678724494457,3.741345203920013,0.0,0.0,94/111,30.74%,Metabolism of proteins,Metabolism and Homeostasis
+Inhibitory neuron,Formation of a pool of free 40S subunits,0.477109311521274,3.728305837911249,0.0,0.0,90/100,30.74%,Metabolism of proteins,Metabolism and Homeostasis
+Inhibitory neuron,Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC),0.5068146579395274,3.6403173275031766,0.0,0.0,78/94,19.62%,Metabolism of RNA,Metabolism and Homeostasis
+Inhibitory neuron,Eukaryotic Translation Termination,0.5146685803129348,3.6149073617880374,0.0,0.0,77/92,19.62%,Metabolism of proteins,Metabolism and Homeostasis
+Inhibitory neuron,Selenoamino acid metabolism,0.36834032220681384,3.2513515824464303,0.0,0.0,49/107,7.96%,Metabolism,Metabolism and Homeostasis
+Inhibitory neuron,Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC),0.3435273940064815,3.206145743783719,0.0,0.0,44/114,6.98%,Metabolism of RNA,Metabolism and Homeostasis
+Inhibitory neuron,Nonsense-Mediated Decay (NMD),0.3435273940064815,3.206145743783719,0.0,0.0,44/114,6.98%,Metabolism of RNA,Metabolism and Homeostasis
+Inhibitory neuron,"Formation of the ternary complex, and subsequently, the 43S complex",0.44152205215383655,3.1656957751340324,0.0,0.0,50/51,51.02%,Metabolism of proteins,Metabolism and Homeostasis
+Inhibitory neuron,SRP-dependent cotranslational protein targeting to membrane,0.4476773070267574,3.0620103811923896,0.0,0.0,98/110,31.77%,Metabolism of proteins,Metabolism and Homeostasis
+Inhibitory neuron,L13a-mediated translational silencing of Ceruloplasmin expression,0.41017992209748094,3.031326563358101,0.0,0.0,94/110,30.74%,Metabolism of proteins,Metabolism and Homeostasis
+Inhibitory neuron,Ribosomal scanning and start codon recognition,0.3802869919239075,2.9875613412289574,0.0,0.0,55/58,51.02%,Metabolism of proteins,Metabolism and Homeostasis
+Inhibitory neuron,Translation initiation complex formation,0.38047898113535844,2.973578274685926,0.0,0.0,55/58,51.02%,Metabolism of proteins,Metabolism and Homeostasis
+Inhibitory neuron,Cap-dependent Translation Initiation,0.3575678806803125,2.808378281868695,0.0,0.0,97/118,30.74%,Metabolism of proteins,Metabolism and Homeostasis
+Inhibitory neuron,Eukaryotic Translation Initiation,0.3575678806803125,2.808378281868695,0.0,0.0,97/118,30.74%,Metabolism of proteins,Metabolism and Homeostasis
+Inhibitory neuron,"Activation of the mRNA upon binding of the cap-binding complex and eIFs, and subsequent binding to 43S",0.3484465051508117,2.6929736372840374,0.0,0.0,55/59,51.02%,Metabolism of proteins,Metabolism and Homeostasis
+Inhibitory neuron,FBXL7 down-regulates AURKA during mitotic entry and in early mitosis,0.37966279213229515,2.524500377001851,0.0,0.0,40/41,57.49%,Cell Cycle,Cellular Processes
+Inhibitory neuron,SARS-CoV-2 modulates host translation machinery,0.3083028487229611,2.417512905373873,0.0,0.0,39/49,30.89%,Disease,Other
+Inhibitory neuron,Autodegradation of the E3 ubiquitin ligase COP1,0.3777910690423113,2.4043791127561054,0.0,0.0,36/37,57.49%,Cell Cycle,Cellular Processes
+Inhibitory neuron,Vif-mediated degradation of APOBEC3G,0.3780490297437565,2.391766641766363,0.0,0.0,37/38,57.49%,Disease,Other
+Inhibitory neuron,Vpu mediated degradation of CD4,0.3766563031946531,2.379407284144647,0.0,0.0,37/38,57.49%,Disease,Other
+Inhibitory neuron,Regulation of activated PAK-2p34 by proteasome mediated degradation,0.37516866627755296,2.362506816653108,0.0,0.0,35/36,57.49%,Programmed Cell Death,Cellular Processes
+Inhibitory neuron,Regulation of ornithine decarboxylase (ODC),0.352508970780885,2.3404218006198,0.0,0.0,37/37,64.82%,Metabolism,Metabolism and Homeostasis
+Inhibitory neuron,Regulation of Apoptosis,0.3525491313016235,2.3282788118178237,0.0,0.0,39/39,64.82%,Programmed Cell Death,Cellular Processes
+Inhibitory neuron,Negative regulation of NOTCH4 signaling,0.33253025136359726,2.327202138930213,0.0,0.0,41/43,57.49%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,p53-Independent G1/S DNA Damage Checkpoint,0.3410832109020389,2.272644642827267,0.0,0.0,41/43,57.49%,Cell Cycle,Cellular Processes
+Inhibitory neuron,Ubiquitin-Mediated Degradation of Phosphorylated Cdc25A,0.3410832109020389,2.272644642827267,0.0,0.0,41/43,57.49%,Cell Cycle,Cellular Processes
+Inhibitory neuron,Degradation of AXIN,0.33371639462267355,2.2704025277871884,0.0,0.0,39/41,57.49%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,GSK3B and BTRC:CUL1-mediated-degradation of NFE2L2,0.35258930097419233,2.2404831124371225,0.0,0.0,41/41,64.82%,Cellular responses to stimuli,Development and Physiology
+Inhibitory neuron,Gluconeogenesis,0.39685253879554766,2.218361137059093,0.0,0.0,9/23,6.37%,Metabolism,Metabolism and Homeostasis
+Inhibitory neuron,Metabolism of polyamines,0.30961144705302046,2.211742302082997,0.0,0.0,43/44,64.82%,Metabolism,Metabolism and Homeostasis
+Inhibitory neuron,Mitochondrial translation initiation,0.2230899981401497,2.1797569609420098,0.0,0.0,80/87,62.33%,Metabolism of proteins,Metabolism and Homeostasis
+Inhibitory neuron,Mitochondrial ribosome-associated quality control,0.24134900365983014,2.137003333856497,0.0,0.0,81/87,62.33%,Metabolism of proteins,Metabolism and Homeostasis
+Inhibitory neuron,Regulation of expression of SLITs and ROBOs,0.29809763076258977,2.1290258491945564,0.0,0.0,120/151,31.48%,Developmental Biology,Development and Physiology
+Inhibitory neuron,Hh mutants are degraded by ERAD,0.3033895824874472,2.1097951412647986,0.0,0.0,41/42,64.82%,Disease,Other
+Inhibitory neuron,Mitochondrial translation elongation,0.222489891266692,2.0855367095350417,0.0,0.0,80/87,62.33%,Metabolism of proteins,Metabolism and Homeostasis
+Inhibitory neuron,GLI3 is processed to GLI3R by the proteasome,0.3186593168214625,2.0727775110126014,0.0,0.0,43/45,59.12%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,Ubiquitin-dependent degradation of Cyclin D,0.3129848121808018,2.0029734304701936,0.0,0.0,36/38,57.49%,Cell Cycle,Cellular Processes
+Inhibitory neuron,Influenza Viral RNA Transcription and Replication,0.272076913494098,1.995149999174408,0.0,0.0,52/133,7.96%,Disease,Other
+Inhibitory neuron,Mitochondrial translation,0.20396947892106107,1.9871606922929816,0.0,0.0,88/97,62.33%,Metabolism of proteins,Metabolism and Homeostasis
+Inhibitory neuron,NIK-->noncanonical NF-kB signaling,0.3071257203777133,1.9863244532221611,0.0,0.0,42/45,57.49%,Immune System,Immune System
+Inhibitory neuron,AUF1 (hnRNP D0) binds and destabilizes mRNA,0.30611873578166854,1.9728458822681487,0.0,0.0,40/41,64.82%,Metabolism of RNA,Metabolism and Homeostasis
+Inhibitory neuron,SCF-beta-TrCP mediated degradation of Emi1,0.3045964146348139,1.9677580799676273,0.0,0.0,39/41,59.15%,Cell Cycle,Cellular Processes
+Inhibitory neuron,Mitochondrial translation termination,0.22756818277111301,1.9613828110611817,0.0,0.0,81/88,62.33%,Metabolism of proteins,Metabolism and Homeostasis
+Inhibitory neuron,Cellular response to starvation,0.25821173188896723,1.9320516212193748,0.0,0.0,52/148,7.52%,Cellular responses to stimuli,Development and Physiology
+Inhibitory neuron,Degradation of GLI1 by the proteasome,0.30287423256916984,1.9118892216896846,0.0,0.0,44/45,64.82%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,Degradation of DVL,0.272419800258854,1.90946825257252,0.0,0.0,40/43,58.33%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,Response of Mtb to phagocytosis,0.3753324213090009,1.8687778634586873,0.0,0.0,21/22,53.94%,Disease,Other
+Inhibitory neuron,rRNA processing,0.19169484766522374,1.828643523916207,0.0,0.0,191/195,75.71%,Metabolism of RNA,Metabolism and Homeostasis
+Inhibitory neuron,Degradation of GLI2 by the proteasome,0.280122883295087,1.8217586352075454,0.0,0.0,42/45,59.12%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,Defective CFTR causes cystic fibrosis,0.26707331651844846,1.818872648880746,0.0,0.0,45/47,65.55%,Disease,Other
+Inhibitory neuron,Hh mutants abrogate ligand secretion,0.256204228356241,1.8028825866005203,0.0,0.0,43/45,64.82%,Disease,Other
+Inhibitory neuron,Degradation of CRY and PER proteins,0.2737118993976414,1.792140356391017,0.0,0.0,45/47,64.82%,Circadian clock,Development and Physiology
+Inhibitory neuron,Regulation of PTEN stability and activity,0.22417777947434292,1.7735648802468857,0.0,0.0,49/55,57.49%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,PINK1-PRKN Mediated Mitophagy,0.3119228698161594,1.7504547690686418,0.0,0.0,27/29,53.82%,Autophagy,Cellular Processes
+Inhibitory neuron,Major pathway of rRNA processing in the nucleolus and cytosol,0.18499119395088448,1.7339713374269734,0.0,0.0,170/174,75.71%,Metabolism of RNA,Metabolism and Homeostasis
+Inhibitory neuron,rRNA processing in the nucleus and cytosol,0.18793086878932244,1.7311494849842437,0.0,0.0,180/184,75.71%,Metabolism of RNA,Metabolism and Homeostasis
+Inhibitory neuron,Autodegradation of Cdh1 by Cdh1:APC/C,0.23139655599260642,1.6619738954373928,0.0,0.0,49/53,61.42%,Cell Cycle,Cellular Processes
+Inhibitory neuron,Hedgehog ligand biogenesis,0.23501870578217626,1.6575513845593712,0.0,0.0,46/51,57.49%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,Complex IV assembly,0.22806713573063753,1.6449354764677493,0.0,0.0,33/42,38.72%,Metabolism,Metabolism and Homeostasis
+Inhibitory neuron,UCH proteinases,0.2184997087139525,1.5557136441826809,0.0,0.0,68/70,72.74%,Metabolism of proteins,Metabolism and Homeostasis
+Inhibitory neuron,Influenza Infection,0.21997094373215983,1.5490669359797198,0.0,0.0,50/153,7.52%,Disease,Other
+Inhibitory neuron,rRNA modification in the nucleus and cytosol,0.21280419873617104,1.4927130951897973,0.0,0.0,53/54,75.71%,Metabolism of RNA,Metabolism and Homeostasis
+Inhibitory neuron,RHOBTB GTPase Cycle,0.22223041227098164,1.4610325065335612,0.0,0.0,34/35,72.95%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,Deadenylation-dependent mRNA decay,0.21564671746090266,1.440709732064373,0.0,0.0,49/50,75.32%,Metabolism of RNA,Metabolism and Homeostasis
+Inhibitory neuron,Retrograde transport at the Trans-Golgi-Network,0.1995893772310632,1.4301043455860367,0.0,0.0,47/48,76.67%,Vesicle-mediated transport,Cellular Processes
+Inhibitory neuron,Orc1 removal from chromatin,0.20331135216656993,1.4002858625340613,0.0,0.0,55/57,71.62%,DNA Replication,Cellular Processes
+Inhibitory neuron,CDK-mediated phosphorylation and removal of Cdc6,0.19636595937383283,1.377112807446465,0.0,0.0,55/59,65.41%,DNA Replication,Cellular Processes
+Inhibitory neuron,Mitochondrial protein degradation,0.1915507854858465,1.3094222719411248,0.0,0.0,72/81,60.49%,Metabolism of proteins,Metabolism and Homeostasis
+Inhibitory neuron,Signaling by ROBO receptors,0.15433789261392264,1.2976535406070473,0.0,0.0,119/195,24.02%,Developmental Biology,Development and Physiology
+Inhibitory neuron,SARS-CoV-1-host interactions,0.14235622742612347,1.2710854051838032,0.0,0.0,19/92,6.51%,Disease,Other
+Inhibitory neuron,G alpha (i) signalling events,-0.3044821113328645,-1.465738935950658,0.0,0.0,116/261,33.16%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,G alpha (q) signalling events,-0.3262857687953476,-1.5384894054866776,0.0,0.0,90/195,33.56%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,Muscle contraction,-0.32927346378620953,-1.5565105292370554,0.0,0.0,70/191,24.68%,Muscle contraction,Development and Physiology
+Inhibitory neuron,Negative regulation of the PI3K/AKT network,-0.35114943916329583,-1.5784869814806464,0.002002002002002002,0.04694246485291261,54/113,31.76%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,Cardiac conduction,-0.35243899815725305,-1.6124306681681835,0.0,0.0,48/126,24.67%,Muscle contraction,Development and Physiology
+Inhibitory neuron,Sensory Perception,-0.33043975594613495,-1.6172708857916878,0.0,0.0,84/304,16.81%,Sensory Perception,Development and Physiology
+Inhibitory neuron,"PI5P, PP2A and IER3 Regulate PI3K/AKT Signaling",-0.3661747653270104,-1.6317925559461917,0.001002004008016032,0.025414954541042485,52/106,31.76%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,GPCR ligand binding,-0.3384911422420901,-1.6648975465403597,0.0,0.0,126/368,21.47%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,Complement cascade,-0.4125064036213111,-1.6687819370081132,0.002026342451874367,0.04733656493523614,20/51,19.34%,Immune System,Immune System
+Inhibitory neuron,Peptide ligand-binding receptors,-0.3640315611206056,-1.675546556059032,0.0,0.0,46/150,17.53%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,Olfactory Signaling Pathway,-0.37372849328140595,-1.685980271713895,0.001001001001001001,0.025414954541042485,19/108,4.89%,Sensory Perception,Development and Physiology
+Inhibitory neuron,Class A/1 (Rhodopsin-like receptors),-0.3561554132115721,-1.7077437390838357,0.0,0.0,62/254,10.98%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,Expression and translocation of olfactory receptors,-0.38465655071043436,-1.73038936077125,0.0010030090270812437,0.025414954541042485,18/101,4.89%,Sensory Perception,Development and Physiology
+Inhibitory neuron,Amine ligand-binding receptors,-0.4590746622591438,-1.7621093361936737,0.0010362694300518134,0.026047668393782385,22/35,34.76%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,Regulation of beta-cell development,-0.47519919378701525,-1.8048359530199491,0.002074688796680498,0.04775584028696062,15/36,15.85%,Developmental Biology,Development and Physiology
+Inhibitory neuron,Antimicrobial peptides,-0.478903172803606,-1.8249532919755829,0.0010330578512396695,0.026047668393782385,12/39,10.34%,Immune System,Immune System
+Inhibitory neuron,Gap junction assembly,-0.514067140362164,-1.8512750716951298,0.0010471204188481676,0.02621555662168082,9/28,8.88%,Vesicle-mediated transport,Cellular Processes
+Inhibitory neuron,Constitutive Signaling by Aberrant PI3K in Cancer,-0.4320449977598532,-1.8544351851438212,0.0,0.0,32/80,18.01%,Disease,Other
+Inhibitory neuron,Hyaluronan degradation,-0.6058161089573553,-1.9055769539839362,0.0,0.0,7/16,11.98%,Metabolism,Metabolism and Homeostasis
+Inhibitory neuron,Fertilization,-0.5556445489526032,-1.9650363819438985,0.0,0.0,13/25,14.16%,Reproduction,Development and Physiology
+Inhibitory neuron,Phosphorylation of CD3 and TCR zeta chains,-0.6006112638690199,-1.9728669146016458,0.0,0.0,13/18,26.05%,Immune System,Immune System
+Inhibitory neuron,Co-inhibition by PD-1,-0.6097892091095555,-1.990352436418082,0.0010905125408942203,0.027193574630870163,12/18,26.33%,Immune System,Immune System
+Inhibitory neuron,Generation of second messenger molecules,-0.5504683610507627,-2.018135132807536,0.0,0.0,14/29,14.73%,Immune System,Immune System
+Inhibitory neuron,Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell,-0.4704781311955296,-2.069177717424979,0.0,0.0,29/99,11.03%,Immune System,Immune System
+Inhibitory neuron,Translocation of ZAP-70 to Immunological synapse,-0.6886048115116958,-2.139558659872236,0.0,0.0,10/15,14.73%,Immune System,Immune System
+Microglia-PVM,RUNX2 regulates bone development,0.4677707703024721,2.058286234335044,0.0,0.0,9/24,9.49%,Gene expression (Transcription),Other
+Microglia-PVM,RUNX2 regulates osteoblast differentiation,0.5084914466828564,2.0379979626429283,0.0,0.0,7/18,9.06%,Gene expression (Transcription),Other
+Microglia-PVM,Regulation of KIT signaling,0.5278782513083202,1.9771636282398477,0.0,0.0,4/16,5.17%,Signal Transduction,Signaling and Communication
+Microglia-PVM,Signaling by CSF3 (G-CSF),0.4108250730942024,1.7938147027756224,0.0,0.0,27/27,59.00%,Immune System,Immune System
+Microglia-PVM,Inactivation of CSF3 (G-CSF) signaling,0.4106786427145708,1.7003693854411446,0.0,0.0,22/22,59.00%,Immune System,Immune System
+Microglia-PVM,Signaling by SCF-KIT,0.33578097145675767,1.6470965614904296,0.0,0.0,6/40,5.17%,Signal Transduction,Signaling and Communication
+Microglia-PVM,Transcriptional regulation by RUNX2,0.23242404359674962,1.4207965630533435,0.0,0.0,11/89,5.67%,Gene expression (Transcription),Other
+Microglia-PVM,Assembly of collagen fibrils and other multimeric structures,-0.5129485861525184,-1.685209214285134,0.0020898641588296763,0.04790546979226225,14/40,17.69%,Extracellular matrix organization,Signaling and Communication
+Microglia-PVM,Voltage gated Potassium channels,-0.5625472041541107,-1.7794439957907908,0.0020964360587002098,0.04790546979226225,20/35,22.62%,Neuronal System,Neuronal System
+Vasculature,Polymerase switching on the C-strand of the telomere,0.6031267446172425,1.7648048984983509,0.0016,0.0397407114624506,8/22,10.60%,Cell Cycle,Cellular Processes
+Vasculature,G alpha (z) signalling events,-0.4793743610130038,-1.7275768576108546,0.0,0.0,14/34,16.96%,Signal Transduction,Signaling and Communication
+Vasculature,HSF1 activation,-0.5430093379618319,-1.7946561812273054,0.0,0.0,10/24,15.01%,Cellular responses to stimuli,Development and Physiology
+Vasculature,Attenuation phase,-0.6047764706654314,-1.9094895134221344,0.0,0.0,10/21,15.01%,Cellular responses to stimuli,Development and Physiology
+Vasculature,Syndecan interactions,-0.5821181800036798,-1.9191095752688885,0.0,0.0,7/23,15.39%,Extracellular matrix organization,Signaling and Communication

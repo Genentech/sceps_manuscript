@@ -1,0 +1,46 @@
+TOPIC	GOBP
+1	anatomical structure morphogenesis, system development, multicellular organism development
+2	system development, cell communication, signaling
+3	immune system process, response to stimulus, regulation of immune system process
+4	system development, cell communication, signaling
+5	system development, anatomical structure development, developmental process
+6	developmental process, anatomical structure development, system development
+7	cell morphogenesis, anatomical structure development, cell development
+8	neuron differentiation, generation of neurons, system development
+9	system development, cell communication, multicellular organism development
+10	cell communication, signaling, system development
+11	cell communication, signaling, cell migration
+12	immune system process, response to stimulus, regulation of immune system process
+13	protein refolding, extracellular structure organization, behavior
+14	signaling, cell communication, system development
+15	system development, multicellular organism development, developmental process
+16	multicellular organismal process, system development, multicellular organism development
+17	cell communication, signaling, anatomical structure development
+18	anatomical structure morphogenesis, cell adhesion, system development
+19	anatomical structure development, developmental process, multicellular organism development
+20	synaptic signaling, multicellular organismal process, multicellular organism development
+21	anatomical structure development, regulation of locomotion, regulation of cell motility
+22	nervous system development, system development, neurogenesis
+23	cell morphogenesis, neurogenesis, neuron differentiation
+24	system development, multicellular organism development, anatomical structure development
+25	multicellular organism development, anatomical structure development, system development
+26	anatomical structure morphogenesis, signaling, cell communication
+27	anatomical structure development, developmental process, multicellular organismal process
+28	system development, regulation of negative chemotaxis, cell communication
+29	developmental process, system development, anatomical structure development
+30	nervous system development, cell communication, regulation of trans-synaptic signaling
+31	system development, multicellular organism development, anatomical structure development
+32	nervous system development, system development, multicellular organism development
+33	cell adhesion, response to stimulus, anatomical structure development
+34	anatomical structure morphogenesis, system development, developmental process
+35	regulation of locomotion, locomotion, regulation of cell motility
+36	nervous system development, generation of neurons, neuron differentiation
+37	system development, anatomical structure development, multicellular organism development
+38	cell morphogenesis, anatomical structure morphogenesis, anatomical structure development
+39	signaling, cell communication, system development
+40	anatomical structure morphogenesis, system development, regulation of locomotion
+41	cell communication, signaling, system development
+42	multicellular organism development, anatomical structure development, system development
+43	system development, anatomical structure development, multicellular organism development
+44	response to stimulus, anatomical structure morphogenesis, cell communication
+45	system development, multicellular organism development, anatomical structure development

@@ -1,0 +1,31 @@
+topic;GROUP
+1;Vasculature development
+2;Extracellular structure organization
+3;Vasculature development
+4;Response to stimulus
+5;Vasculature development
+6;Immune
+7;Response to stimulus
+8;Response to stimulus
+9;Response to stimulus
+10;Response to stimulus
+11;Cilium movement
+12;Immune
+13;Response to stimulus
+14;Vasculature development
+15;Immune
+16;Cell cycle
+17;Response to stimulus
+18;Cilium movement
+19;Immune
+20;Immune
+21;Immune
+22;Cilium movement
+23;Immune
+24;Response to stimulus
+25;Response to stimulus
+26;Response to stimulus
+27;Vasculature development
+28;Immune
+29;Response to stimulus
+30;Response to stimulus

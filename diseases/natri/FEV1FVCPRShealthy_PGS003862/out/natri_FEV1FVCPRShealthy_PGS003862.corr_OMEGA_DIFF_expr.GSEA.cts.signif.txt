@@ -1,0 +1,211 @@
+Cell Type,Term,ES,NES,NOM p-val,FDR,Tag %,Gene %,Topic,Pathway Theme
+Endothelial Cells,Eukaryotic Translation Elongation,0.6795939702100101,2.6335749877783297,0.0,0.0,71/89,26.38%,Metabolism of proteins,Metabolism and Homeostasis
+Endothelial Cells,Peptide chain elongation,0.6778385566494437,2.6175078144416797,0.0,0.0,68/86,26.38%,Metabolism of proteins,Metabolism and Homeostasis
+Endothelial Cells,Viral mRNA Translation,0.6720104214188412,2.5976973101468848,0.0,0.0,66/86,26.38%,Disease,Other
+Endothelial Cells,Selenocysteine synthesis,0.6567283871555423,2.561779347613943,0.0,0.0,66/88,26.38%,Metabolism,Metabolism and Homeostasis
+Endothelial Cells,Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC),0.6547153789057976,2.553756137071393,0.0,0.0,68/92,26.38%,Metabolism of RNA,Metabolism and Homeostasis
+Endothelial Cells,Nonsense-Mediated Decay (NMD),0.6270523782176264,2.517568666555718,0.0,0.0,73/112,26.38%,Metabolism of RNA,Metabolism and Homeostasis
+Endothelial Cells,Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC),0.6270523782176264,2.517568666555718,0.0,0.0,73/112,26.38%,Metabolism of RNA,Metabolism and Homeostasis
+Endothelial Cells,Eukaryotic Translation Termination,0.6406981359133502,2.5040851747817,0.0,0.0,67/90,26.38%,Metabolism of proteins,Metabolism and Homeostasis
+Endothelial Cells,Formation of a pool of free 40S subunits,0.6265646334940581,2.470420950344314,0.0,0.0,70/98,26.38%,Metabolism of proteins,Metabolism and Homeostasis
+Endothelial Cells,Response of EIF2AK4 (GCN2) to amino acid deficiency,0.613632201959743,2.4210224473526654,0.0,0.0,63/97,23.98%,Cellular responses to stimuli,Development and Physiology
+Endothelial Cells,L13a-mediated translational silencing of Ceruloplasmin expression,0.6014771452253809,2.406131044942329,0.0,0.0,72/108,26.38%,Metabolism of proteins,Metabolism and Homeostasis
+Endothelial Cells,Regulation of expression of SLITs and ROBOs,0.5782412834741141,2.405568921921405,0.0,0.0,75/141,27.18%,Developmental Biology,Development and Physiology
+Endothelial Cells,GTP hydrolysis and joining of the 60S ribosomal subunit,0.5968720392444843,2.397482706778254,0.0,0.0,71/109,26.38%,Metabolism of proteins,Metabolism and Homeostasis
+Endothelial Cells,SRP-dependent cotranslational protein targeting to membrane,0.6034869760055054,2.3971105179950385,0.0,0.0,68/107,26.38%,Metabolism of proteins,Metabolism and Homeostasis
+Endothelial Cells,SARS-CoV-1 modulates host translation machinery,0.7123322921622758,2.3703254671120697,0.0,0.0,22/36,13.83%,Disease,Other
+Endothelial Cells,Eukaryotic Translation Initiation,0.5753697674475349,2.332240341730365,0.0,0.0,74/116,26.38%,Metabolism of proteins,Metabolism and Homeostasis
+Endothelial Cells,Cap-dependent Translation Initiation,0.5753697674475349,2.332240341730365,0.0,0.0,74/116,26.38%,Metabolism of proteins,Metabolism and Homeostasis
+Endothelial Cells,Selenoamino acid metabolism,0.5800463509912677,2.3210384592592352,0.0,0.0,67/99,26.38%,Metabolism,Metabolism and Homeostasis
+Endothelial Cells,Influenza Viral RNA Transcription and Replication,0.5479025775056043,2.2559818763535744,0.0,0.0,76/130,26.38%,Disease,Other
+Endothelial Cells,Cellular response to starvation,0.5205437802497572,2.1641137911963364,0.0,0.0,58/140,13.83%,Cellular responses to stimuli,Development and Physiology
+Endothelial Cells,Influenza Infection,0.5086130533456013,2.1296192765655455,0.0,0.0,73/149,23.98%,Disease,Other
+Endothelial Cells,Signaling by ROBO receptors,0.47631760836027764,2.0337600670332616,0.0,0.0,82/172,27.18%,Developmental Biology,Development and Physiology
+Endothelial Cells,"Formation of the ternary complex, and subsequently, the 43S complex",0.5713489571757605,2.0252115081327497,0.0,0.0,33/51,27.75%,Metabolism of proteins,Metabolism and Homeostasis
+Endothelial Cells,Translation initiation complex formation,0.5372334434501336,1.9661700451947879,0.0,0.0,35/58,27.75%,Metabolism of proteins,Metabolism and Homeostasis
+Endothelial Cells,Ribosomal scanning and start codon recognition,0.5311064820047424,1.9351769671086616,0.0,0.0,34/58,27.75%,Metabolism of proteins,Metabolism and Homeostasis
+Endothelial Cells,"Activation of the mRNA upon binding of the cap-binding complex and eIFs, and subsequent binding to 43S",0.5270621741337421,1.9337420619023082,0.0,0.0,35/59,27.75%,Metabolism of proteins,Metabolism and Homeostasis
+Endothelial Cells,SARS-CoV-2 modulates host translation machinery,0.5254730719496408,1.8557874364624696,0.0,0.0,22/48,13.83%,Disease,Other
+Endothelial Cells,Major pathway of rRNA processing in the nucleolus and cytosol,0.4277323256828621,1.8397347811541567,0.0,0.0,59/171,14.62%,Metabolism of RNA,Metabolism and Homeostasis
+Endothelial Cells,rRNA processing in the nucleus and cytosol,0.4236550751296916,1.8338111070899514,0.0,0.0,61/181,14.62%,Metabolism of RNA,Metabolism and Homeostasis
+Endothelial Cells,rRNA processing,0.40659795141113175,1.7743609141498864,0.0,0.0,84/191,23.98%,Metabolism of RNA,Metabolism and Homeostasis
+Endothelial Cells,Metabolism of amino acids and derivatives,0.38256360543891754,1.698429642716974,0.0,0.0,95/229,27.18%,Metabolism,Metabolism and Homeostasis
+Endothelial Cells,Translation,0.3581796804014839,1.609855859504374,0.0,0.0,103/266,26.64%,Metabolism of proteins,Metabolism and Homeostasis
+Endothelial Cells,Axon guidance,0.3166310770315346,1.4607706207850093,0.0,0.0,129/358,28.15%,Developmental Biology,Development and Physiology
+Endothelial Cells,Nervous system development,0.3062679028758885,1.4151276821290704,0.0014641288433382138,0.03171317499585284,130/372,28.15%,Developmental Biology,Development and Physiology
+Endothelial Cells,ATF4 activates genes in response to endoplasmic reticulum  stress,-0.5719641316702789,-1.8112561337551099,0.0,0.0,15/26,22.66%,Cellular responses to stimuli,Development and Physiology
+Epithelial Cells,ECM proteoglycans,0.5619617516692581,1.9373139105799404,0.0,0.0,28/47,22.15%,Extracellular matrix organization,Signaling and Communication
+Epithelial Cells,NCAM1 interactions,0.6336289787937757,1.9192847473625396,0.0,0.0,17/22,27.64%,Developmental Biology,Development and Physiology
+Epithelial Cells,Assembly of collagen fibrils and other multimeric structures,0.5633572799399635,1.8899417555142501,0.0,0.0,23/42,18.70%,Extracellular matrix organization,Signaling and Communication
+Epithelial Cells,Collagen biosynthesis and modifying enzymes,0.5632144413514074,1.889299371122272,0.0,0.0,26/39,27.64%,Extracellular matrix organization,Signaling and Communication
+Epithelial Cells,Collagen chain trimerization,0.5995082493169971,1.8571598248094023,0.0,0.0,18/24,27.64%,Extracellular matrix organization,Signaling and Communication
+Epithelial Cells,Crosslinking of collagen fibrils,0.6537781747691448,1.8510886250692493,0.002109704641350211,0.04417319670484227,12/16,21.61%,Extracellular matrix organization,Signaling and Communication
+Epithelial Cells,Elastic fibre formation,0.5595654458715866,1.8217175962090009,0.0,0.0,16/31,21.61%,Extracellular matrix organization,Signaling and Communication
+Epithelial Cells,Infection with Enterobacteria,0.613018381943012,1.811967380480831,0.0010427528675703858,0.02304012240556275,12/19,20.58%,Disease,Other
+Epithelial Cells,Collagen formation,0.516926638027193,1.809386425011455,0.0,0.0,31/57,24.52%,Extracellular matrix organization,Signaling and Communication
+Epithelial Cells,Attachment of bacteria to epithelial cells,0.6176538656895589,1.8021602886913022,0.002105263157894737,0.04417319670484227,12/18,20.58%,Disease,Other
+Epithelial Cells,Biofilm formation,0.6176538656895589,1.8021602886913022,0.002105263157894737,0.04417319670484227,12/18,20.58%,Disease,Other
+Epithelial Cells,Class A/1 (Rhodopsin-like receptors),0.474466425803876,1.763651926159112,0.0,0.0,43/92,24.98%,Signal Transduction,Signaling and Communication
+Epithelial Cells,Diseases associated with glycosaminoglycan metabolism,0.5275110868182752,1.7530474861214953,0.002028397565922921,0.04350665413347845,16/32,25.23%,Disease,Other
+Epithelial Cells,GPCR ligand binding,0.45550764259072124,1.74934792291481,0.0,0.0,49/138,16.50%,Signal Transduction,Signaling and Communication
+Epithelial Cells,Non-integrin membrane-ECM interactions,0.48639420373743325,1.7094166231254562,0.0,0.0,35/58,31.19%,Extracellular matrix organization,Signaling and Communication
+Epithelial Cells,Molecules associated with elastic fibres,0.5334512480058778,1.6824257684879866,0.002044989775051125,0.04364961184902814,12/25,20.97%,Extracellular matrix organization,Signaling and Communication
+Epithelial Cells,Extracellular matrix organization,0.4306689288210363,1.6741960524634614,0.0,0.0,100/199,31.76%,Extracellular matrix organization,Signaling and Communication
+Epithelial Cells,Integrin cell surface interactions,0.4696781334459367,1.657514513057876,0.0,0.0,31/58,30.86%,Extracellular matrix organization,Signaling and Communication
+Epithelial Cells,G alpha (q) signalling events,0.4229229189469985,1.5925991337623664,0.0,0.0,33/105,16.92%,Signal Transduction,Signaling and Communication
+Epithelial Cells,Signaling by GPCR,0.38372293081226505,1.5338877568416276,0.0,0.0,97/321,18.38%,Signal Transduction,Signaling and Communication
+Epithelial Cells,GPCR downstream signalling,0.3736754891307587,1.487743538847729,0.0,0.0,85/289,18.38%,Signal Transduction,Signaling and Communication
+Epithelial Cells,Sensory Perception,0.38893604665022297,1.462572145727027,0.001,0.02231979695431472,58/118,33.34%,Sensory Perception,Development and Physiology
+Epithelial Cells,HSP90 chaperone cycle for steroid hormone receptors (SHR) in the presence of ligand,-0.14617047835926988,-1.101579523141272,0.0,0.0,42/44,71.19%,Cellular responses to stimuli,Development and Physiology
+Epithelial Cells,"Formation of the ternary complex, and subsequently, the 43S complex",-0.17468582037911085,-1.1310978544242545,0.0,0.0,49/51,73.27%,Metabolism of proteins,Metabolism and Homeostasis
+Epithelial Cells,Cellular response to hypoxia,-0.16275798384891055,-1.2004746842311245,0.0,0.0,50/57,60.78%,Cellular responses to stimuli,Development and Physiology
+Epithelial Cells,GSK3B and BTRC:CUL1-mediated-degradation of NFE2L2,-0.20840236092882675,-1.2143639409643727,0.0,0.0,37/41,60.78%,Cellular responses to stimuli,Development and Physiology
+Epithelial Cells,Negative regulation of NOTCH4 signaling,-0.20092998902183484,-1.2534943112414505,0.0,0.0,40/43,60.78%,Signal Transduction,Signaling and Communication
+Epithelial Cells,Hh mutants are degraded by ERAD,-0.2115874855156431,-1.3124885194995142,0.0,0.0,42/42,78.92%,Disease,Other
+Epithelial Cells,Protein ubiquitination,-0.19904950382327807,-1.3433351598796757,0.0,0.0,59/62,70.43%,Metabolism of proteins,Metabolism and Homeostasis
+Epithelial Cells,RUNX1 regulates transcription of genes involved in differentiation of HSCs,-0.16972415241730215,-1.364780637107237,0.0,0.0,51/52,78.92%,Gene expression (Transcription),Other
+Epithelial Cells,GLI3 is processed to GLI3R by the proteasome,-0.19826920105084223,-1.373976669077579,0.0,0.0,45/45,80.25%,Signal Transduction,Signaling and Communication
+Epithelial Cells,SARS-CoV-2 modulates host translation machinery,-0.22881775128673326,-1.3864450335876624,0.0,0.0,48/49,72.19%,Disease,Other
+Epithelial Cells,NIK-->noncanonical NF-kB signaling,-0.21163653222067688,-1.3918711428792996,0.0,0.0,45/45,78.92%,Immune System,Immune System
+Epithelial Cells,Complex I biogenesis,-0.18881497524752475,-1.3951049734979017,0.0,0.0,59/59,81.21%,Metabolism,Metabolism and Homeostasis
+Epithelial Cells,Translation initiation complex formation,-0.1879468733655353,-1.4032260190893928,0.0,0.0,56/58,73.27%,Metabolism of proteins,Metabolism and Homeostasis
+Epithelial Cells,Dectin-1 mediated noncanonical NF-kB signaling,-0.21165288617572056,-1.403264974407179,0.0,0.0,46/46,78.92%,Immune System,Immune System
+Epithelial Cells,Vpu mediated degradation of CD4,-0.23918339562504626,-1.403877980042675,0.0,0.0,35/38,60.78%,Disease,Other
+Epithelial Cells,Ribosomal scanning and start codon recognition,-0.18941078689892465,-1.4118767925898739,0.0,0.0,56/58,73.27%,Metabolism of proteins,Metabolism and Homeostasis
+Epithelial Cells,"Activation of the mRNA upon binding of the cap-binding complex and eIFs, and subsequent binding to 43S",-0.18957058942989893,-1.4318493468774836,0.0,0.0,57/59,73.27%,Metabolism of proteins,Metabolism and Homeostasis
+Epithelial Cells,Degradation of GLI1 by the proteasome,-0.21162018079270647,-1.4351972062708853,0.0,0.0,44/44,78.92%,Signal Transduction,Signaling and Communication
+Epithelial Cells,Autodegradation of the E3 ubiquitin ligase COP1,-0.23843722586107075,-1.4493148681651693,0.0,0.0,34/37,60.78%,Cell Cycle,Cellular Processes
+Epithelial Cells,Regulation of mRNA stability by proteins that bind AU-rich elements,-0.16403177580114986,-1.4501174904560736,0.0,0.0,74/75,80.43%,Metabolism of RNA,Metabolism and Homeostasis
+Epithelial Cells,Ubiquitin-dependent degradation of Cyclin D,-0.24123041467047912,-1.456701372690663,0.0,0.0,35/38,60.78%,Cell Cycle,Cellular Processes
+Epithelial Cells,Degradation of DVL,-0.21922428243082975,-1.4650424762641958,0.0,0.0,37/41,60.78%,Signal Transduction,Signaling and Communication
+Epithelial Cells,Selenocysteine synthesis,-0.19698247158521548,-1.4868933490132377,0.0,0.0,86/90,68.67%,Metabolism,Metabolism and Homeostasis
+Epithelial Cells,Regulation of activated PAK-2p34 by proteasome mediated degradation,-0.25371918279861766,-1.5328309237518132,0.0,0.0,34/36,63.89%,Programmed Cell Death,Cellular Processes
+Epithelial Cells,Degradation of CRY and PER proteins,-0.22488018818452704,-1.5538468870527495,0.0,0.0,43/47,61.51%,Circadian clock,Development and Physiology
+Epithelial Cells,SARS-CoV-1 modulates host translation machinery,-0.2545177987054475,-1.6105978105305712,0.0,0.0,35/36,67.73%,Disease,Other
+Epithelial Cells,Intraflagellar transport,-0.23648385321929832,-1.6261041029173553,0.0,0.0,37/42,46.71%,Organelle biogenesis and maintenance,Cellular Processes
+Epithelial Cells,Regulation of RUNX3 expression and activity,-0.25220713100597736,-1.65483721265315,0.0,0.0,40/43,60.78%,Gene expression (Transcription),Other
+Epithelial Cells,AUF1 (hnRNP D0) binds and destabilizes mRNA,-0.28809248115227626,-1.6556903668043432,0.0,0.0,39/41,60.78%,Metabolism of RNA,Metabolism and Homeostasis
+Epithelial Cells,Regulation of CDH1 posttranslational processing and trafficking to plasma membrane,-0.2884031262331298,-1.659673022724939,0.0,0.0,30/31,62.73%,Cell-Cell communication,Signaling and Communication
+Epithelial Cells,Degradation of AXIN,-0.2609077003940995,-1.7124267186897413,0.0,0.0,38/41,60.78%,Signal Transduction,Signaling and Communication
+Epithelial Cells,Nonsense-Mediated Decay (NMD),-0.16622056068795737,-1.725744756690938,0.0,0.0,95/113,51.28%,Metabolism of RNA,Metabolism and Homeostasis
+Epithelial Cells,Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC),-0.16622056068795737,-1.725744756690938,0.0,0.0,95/113,51.28%,Metabolism of RNA,Metabolism and Homeostasis
+Epithelial Cells,Response of EIF2AK4 (GCN2) to amino acid deficiency,-0.19862882776769847,-1.8156525482025003,0.0,0.0,83/98,48.98%,Cellular responses to stimuli,Development and Physiology
+Epithelial Cells,Vif-mediated degradation of APOBEC3G,-0.2873358979704601,-1.8160260845063378,0.0,0.0,36/38,60.78%,Disease,Other
+Epithelial Cells,"Respiratory syncytial virus (RSV) genome replication, transcription and translation",-0.3962991518889745,-1.8530007392238648,0.0,0.0,17/17,60.43%,Disease,Other
+Epithelial Cells,Viral mRNA Translation,-0.29059080426882233,-1.9969995960353548,0.0,0.0,80/87,53.85%,Disease,Other
+Epithelial Cells,Formation of a pool of free 40S subunits,-0.22525828243119045,-2.1355285988041386,0.0,0.0,86/99,51.16%,Metabolism of proteins,Metabolism and Homeostasis
+Epithelial Cells,Eukaryotic Translation Termination,-0.26884501261556265,-2.21167034262794,0.0,0.0,80/91,49.03%,Metabolism of proteins,Metabolism and Homeostasis
+Epithelial Cells,Antimicrobial peptides,-0.4052390486470372,-2.2985577584800962,0.0,0.0,8/28,1.96%,Immune System,Immune System
+Epithelial Cells,Peptide chain elongation,-0.297249422151451,-2.3306696827303686,0.0,0.0,78/87,48.98%,Metabolism of proteins,Metabolism and Homeostasis
+Epithelial Cells,Eukaryotic Translation Elongation,-0.3013232862187074,-2.406078498663417,0.0,0.0,81/90,48.98%,Metabolism of proteins,Metabolism and Homeostasis
+Epithelial Cells,Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC),-0.29284067029603233,-2.5518175667780993,0.0,0.0,83/93,49.03%,Metabolism of RNA,Metabolism and Homeostasis
+Immune Cells,Activation of Matrix Metalloproteinases,0.7050328428171735,2.4382956923488353,0.0,0.0,3/15,0.64%,Extracellular matrix organization,Signaling and Communication
+Immune Cells,DNA strand elongation,0.5084625303122878,2.0610328111891443,0.0,0.0,28/32,41.89%,DNA Replication,Cellular Processes
+Immune Cells,Activation of the pre-replicative complex,0.4945238392428547,1.9888459507583156,0.0,0.0,28/33,39.69%,DNA Replication,Cellular Processes
+Immune Cells,Telomere C-strand (Lagging Strand) Synthesis,0.4745229683678377,1.9436734879714328,0.0,0.0,27/33,41.95%,Cell Cycle,Cellular Processes
+Immune Cells,Polymerase switching on the C-strand of the telomere,0.4917453642762251,1.8982637141660592,0.0020768431983385254,0.04411536011156761,21/25,41.95%,Cell Cycle,Cellular Processes
+Immune Cells,Lagging Strand Synthesis,0.507813792276319,1.8587447022723524,0.0010660980810234541,0.02343816631130064,18/20,45.19%,DNA Replication,Cellular Processes
+Immune Cells,Extension of Telomeres,0.41724520554275996,1.8501021692057131,0.0,0.0,36/48,41.95%,Cell Cycle,Cellular Processes
+Immune Cells,Regulation of MITF-M-dependent genes involved in cell cycle and proliferation,0.5329818740050561,1.8256900387212716,0.0010741138560687433,0.023496908582757534,8/17,19.54%,Developmental Biology,Development and Physiology
+Immune Cells,Activation of ATR in response to replication stress,0.42201993293716317,1.7231071473897206,0.0010183299389002036,0.022614124956283812,28/36,41.89%,Cell Cycle,Cellular Processes
+Immune Cells,Chromosome Maintenance,0.35537078357383367,1.6993779562226599,0.0,0.0,56/85,41.95%,Cell Cycle,Cellular Processes
+Immune Cells,Epigenetic regulation of gene expression,0.2830345592747448,1.487896760974105,0.0,0.0,150/235,47.98%,Gene expression (Transcription),Other
+Immune Cells,"Cell Cycle, Mitotic",0.24779483517304676,1.3526484143636646,0.002,0.0431078431372549,239/458,41.93%,Cell Cycle,Cellular Processes
+Immune Cells,UCH proteinases,-0.14075078383187864,-1.2024853390984431,0.0,0.0,70/70,86.02%,Metabolism of proteins,Metabolism and Homeostasis
+Immune Cells,Dectin-1 mediated noncanonical NF-kB signaling,-0.15672841072485832,-1.209047238564026,0.0,0.0,48/48,84.40%,Immune System,Immune System
+Immune Cells,mRNA Splicing - Minor Pathway,-0.17608273824141385,-1.2573456906611433,0.0,0.0,46/50,70.95%,Metabolism of RNA,Metabolism and Homeostasis
+Immune Cells,Autodegradation of Cdh1 by Cdh1:APC/C,-0.18091246856618076,-1.2781267676419743,0.0,0.0,49/53,69.51%,Cell Cycle,Cellular Processes
+Immune Cells,Formation of paraxial mesoderm,-0.15409336941813262,-1.3222769084412413,0.0,0.0,47/47,84.66%,Developmental Biology,Development and Physiology
+Immune Cells,PCP/CE pathway,-0.14181362049625543,-1.3594120925780055,0.0,0.0,60/69,61.81%,Signal Transduction,Signaling and Communication
+Immune Cells,Stabilization of p53,-0.18329032168650905,-1.3983296172919752,0.0,0.0,32/42,46.05%,Cell Cycle,Cellular Processes
+Immune Cells,SCF-beta-TrCP mediated degradation of Emi1,-0.20593325763401918,-1.405934811418039,0.0,0.0,34/41,52.17%,Cell Cycle,Cellular Processes
+Immune Cells,Amyloid fiber formation,-0.22794611979879495,-1.513654095822104,0.0,0.0,31/36,45.67%,Metabolism of proteins,Metabolism and Homeostasis
+Immune Cells,Signaling by NOTCH4,-0.14409108759640332,-1.5159638329470244,0.0,0.0,55/67,57.32%,Signal Transduction,Signaling and Communication
+Immune Cells,Iron uptake and transport,-0.16204964976128525,-1.5532240615963058,0.0,0.0,31/47,28.80%,Transport of small molecules,Cellular Processes
+Immune Cells,Regulation of RUNX3 expression and activity,-0.2243350841988708,-1.5638902915827084,0.0,0.0,37/44,52.17%,Gene expression (Transcription),Other
+Immune Cells,Post-translational protein phosphorylation,-0.16654714981638644,-1.5751202645275038,0.0,0.0,41/57,37.04%,Metabolism of proteins,Metabolism and Homeostasis
+Immune Cells,Regulation of CDH1 Function,-0.19866634276940512,-1.590999137621918,0.0,0.0,45/54,52.17%,Cell-Cell communication,Signaling and Communication
+Immune Cells,p53-Independent G1/S DNA Damage Checkpoint,-0.21503021650445436,-1.6039337772432558,0.0,0.0,35/42,52.17%,Cell Cycle,Cellular Processes
+Immune Cells,Ubiquitin-Mediated Degradation of Phosphorylated Cdc25A,-0.21503021650445436,-1.6039337772432558,0.0,0.0,35/42,52.17%,Cell Cycle,Cellular Processes
+Immune Cells,Hedgehog ligand biogenesis,-0.21737676988036433,-1.6576862919108801,0.0,0.0,42/45,62.67%,Signal Transduction,Signaling and Communication
+Immune Cells,Calnexin/calreticulin cycle,-0.28017896336316056,-1.658979421587677,0.0,0.0,25/25,72.05%,Metabolism of proteins,Metabolism and Homeostasis
+Immune Cells,Degradation of CDH1,-0.21731674153363953,-1.663767265425408,0.0,0.0,42/50,52.17%,Cell-Cell communication,Signaling and Communication
+Immune Cells,GSK3B and BTRC:CUL1-mediated-degradation of NFE2L2,-0.24405966330334627,-1.6713938125354262,0.0,0.0,35/41,52.17%,Cellular responses to stimuli,Development and Physiology
+Immune Cells,Detoxification of Reactive Oxygen Species,-0.30717536455767136,-1.773979040797171,0.0,0.0,23/27,41.54%,Cellular responses to stimuli,Development and Physiology
+Immune Cells,Cross-presentation of soluble exogenous antigens (endosomes),-0.27492386735587987,-1.807245696533172,0.0,0.0,34/39,52.17%,Immune System,Immune System
+Immune Cells,Asymmetric localization of PCP proteins,-0.2432297185512328,-1.8194359899837518,0.0,0.0,40/47,52.17%,Signal Transduction,Signaling and Communication
+Immune Cells,Degradation of DVL,-0.24528110331723996,-1.921860076171734,0.0,0.0,35/41,52.17%,Signal Transduction,Signaling and Communication
+Immune Cells,Ubiquitin-dependent degradation of Cyclin D,-0.27530446217480437,-1.9461319555956087,0.0,0.0,34/38,55.73%,Cell Cycle,Cellular Processes
+Immune Cells,Degradation of AXIN,-0.28245287948940684,-1.9564386495851458,0.0,0.0,36/40,55.73%,Signal Transduction,Signaling and Communication
+Immune Cells,Vif-mediated degradation of APOBEC3G,-0.24801571393609056,-1.9702162919558728,0.0,0.0,34/38,55.73%,Disease,Other
+Immune Cells,Hh mutants abrogate ligand secretion,-0.2813536608215498,-1.972554378808535,0.0,0.0,40/42,62.67%,Disease,Other
+Immune Cells,Diseases of carbohydrate metabolism,-0.33765511286700123,-2.1032959998351552,0.0,0.0,25/26,59.93%,Disease,Other
+Immune Cells,Synthesis of active ubiquitin: roles of E1 and E2 enzymes,-0.32665284151539853,-2.1229709206650895,0.0,0.0,29/30,61.47%,Metabolism of proteins,Metabolism and Homeostasis
+Immune Cells,Regulation of Apoptosis,-0.30162986379272794,-2.1487021425836375,0.0,0.0,37/39,61.45%,Programmed Cell Death,Cellular Processes
+Immune Cells,ABC transporter disorders,-0.2746873110353468,-2.151641184283775,0.0,0.0,49/52,62.67%,Disease,Other
+Immune Cells,Regulation of ornithine decarboxylase (ODC),-0.27931738586415794,-2.1625910181849624,0.0,0.0,33/37,55.73%,Metabolism,Metabolism and Homeostasis
+Immune Cells,"Respiratory syncytial virus (RSV) genome replication, transcription and translation",-0.4385017715539058,-2.1680960423574436,0.0,0.0,17/17,56.22%,Disease,Other
+Immune Cells,FBXL7 down-regulates AURKA during mitotic entry and in early mitosis,-0.32251415063659145,-2.181457920389029,0.0,0.0,37/40,55.73%,Cell Cycle,Cellular Processes
+Immune Cells,Negative regulation of NOTCH4 signaling,-0.29489632917752956,-2.1931090082118336,0.0,0.0,38/43,52.17%,Signal Transduction,Signaling and Communication
+Immune Cells,Somitogenesis,-0.3068173625078628,-2.2155345929460832,0.0,0.0,36/37,65.13%,Developmental Biology,Development and Physiology
+Immune Cells,Regulation of MITF-M-dependent genes involved in lysosome biogenesis and autophagy,-0.4613958038751615,-2.2181934099850475,0.0,0.0,14/16,25.84%,Developmental Biology,Development and Physiology
+Immune Cells,Autodegradation of the E3 ubiquitin ligase COP1,-0.30564332353885515,-2.223793847228585,0.0,0.0,34/37,55.73%,Cell Cycle,Cellular Processes
+Immune Cells,Cellular response to hypoxia,-0.28115745832980793,-2.237072330791403,0.0,0.0,52/52,72.02%,Cellular responses to stimuli,Development and Physiology
+Immune Cells,Binding and Uptake of Ligands by Scavenger Receptors,-0.35667508058102115,-2.2749945430021556,0.0,0.0,19/28,11.87%,Vesicle-mediated transport,Cellular Processes
+Immune Cells,Vpu mediated degradation of CD4,-0.31117311492983,-2.279711074934784,0.0,0.0,35/38,55.73%,Disease,Other
+Immune Cells,Metabolism of polyamines,-0.29699322837091013,-2.354841853518249,0.0,0.0,39/43,55.73%,Metabolism,Metabolism and Homeostasis
+Immune Cells,Regulation of activated PAK-2p34 by proteasome mediated degradation,-0.35504818986646297,-2.362889455624467,0.0,0.0,34/36,55.73%,Programmed Cell Death,Cellular Processes
+Immune Cells,Oxygen-dependent proline hydroxylation of Hypoxia-inducible Factor Alpha,-0.31594388778975324,-2.3746062724098227,0.0,0.0,43/45,61.45%,Cellular responses to stimuli,Development and Physiology
+Immune Cells,The role of GTSE1 in G2/M progression after G2 checkpoint,-0.2950570765680147,-2.404907109180849,0.0,0.0,46/54,45.78%,Cell Cycle,Cellular Processes
+Immune Cells,"Antigen processing: Ub, ATP-independent proteasomal degradation",-0.4776404473243855,-2.4216068181335215,0.0,0.0,18/19,43.00%,Immune System,Immune System
+Immune Cells,Defective CFTR causes cystic fibrosis,-0.306331559265973,-2.4782041322230284,0.0,0.0,44/46,62.67%,Disease,Other
+Immune Cells,Hh mutants are degraded by ERAD,-0.3360294013581285,-2.603450234031944,0.0,0.0,40/41,62.67%,Disease,Other
+Immune Cells,Complex I biogenesis,-0.23135140423214037,-2.6219606611579054,0.0,0.0,46/59,41.61%,Metabolism,Metabolism and Homeostasis
+Immune Cells,Translation initiation complex formation,-0.4390781964854451,-2.867418109860764,0.0,0.0,56/58,47.37%,Metabolism of proteins,Metabolism and Homeostasis
+Immune Cells,AUF1 (hnRNP D0) binds and destabilizes mRNA,-0.34430409956612756,-2.9217581207326235,0.0,0.0,40/41,61.58%,Metabolism of RNA,Metabolism and Homeostasis
+Immune Cells,Proteasome assembly,-0.3252279442575845,-3.131683083818692,0.0,0.0,44/49,52.17%,Metabolism of proteins,Metabolism and Homeostasis
+Immune Cells,SARS-CoV-2 modulates host translation machinery,-0.4543535366744895,-3.1830025901049153,0.0,0.0,45/49,33.00%,Disease,Other
+Immune Cells,"Activation of the mRNA upon binding of the cap-binding complex and eIFs, and subsequent binding to 43S",-0.4401066963424297,-3.1855397809984467,0.0,0.0,57/59,47.37%,Metabolism of proteins,Metabolism and Homeostasis
+Immune Cells,Ribosomal scanning and start codon recognition,-0.44077760515354386,-3.36628809944828,0.0,0.0,56/58,47.37%,Metabolism of proteins,Metabolism and Homeostasis
+Immune Cells,"Formation of the ternary complex, and subsequently, the 43S complex",-0.4916855205492238,-3.4971797827289053,0.0,0.0,50/51,45.35%,Metabolism of proteins,Metabolism and Homeostasis
+Immune Cells,Selenocysteine synthesis,-0.5482081818762922,-4.763600269323044,0.0,0.0,82/90,14.64%,Metabolism,Metabolism and Homeostasis
+Immune Cells,Formation of a pool of free 40S subunits,-0.5199433130293465,-4.764235206296818,0.0,0.0,90/99,20.45%,Metabolism of proteins,Metabolism and Homeostasis
+Immune Cells,SARS-CoV-1 modulates host translation machinery,-0.8057456696239966,-5.323815407762752,0.0,0.0,36/36,19.68%,Disease,Other
+Immune Cells,Eukaryotic Translation Termination,-0.5747129597407861,-5.625476277899606,0.0,0.0,83/91,14.64%,Metabolism of proteins,Metabolism and Homeostasis
+Stromal Cells,Viral mRNA Translation,0.6735768670842587,4.385455424865696,0.0,0.0,55/87,16.15%,Disease,Other
+Stromal Cells,Peptide chain elongation,0.6911531792690385,4.217226528187155,0.0,0.0,60/87,18.06%,Metabolism of proteins,Metabolism and Homeostasis
+Stromal Cells,Selenocysteine synthesis,0.6697733513763696,4.0265909016040755,0.0,0.0,56/88,16.15%,Metabolism,Metabolism and Homeostasis
+Stromal Cells,Eukaryotic Translation Termination,0.6558859338513991,3.956897374614398,0.0,0.0,55/90,16.15%,Metabolism of proteins,Metabolism and Homeostasis
+Stromal Cells,Eukaryotic Translation Elongation,0.6904575459481062,3.782929717516643,0.0,0.0,62/90,18.06%,Metabolism of proteins,Metabolism and Homeostasis
+Stromal Cells,Formation of a pool of free 40S subunits,0.5708236063918798,3.501371580158733,0.0,0.0,59/98,17.87%,Metabolism of proteins,Metabolism and Homeostasis
+Stromal Cells,Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC),0.6204729770429191,3.408684803155762,0.0,0.0,60/93,17.87%,Metabolism of RNA,Metabolism and Homeostasis
+Stromal Cells,Response of EIF2AK4 (GCN2) to amino acid deficiency,0.6207652081260147,3.280559264123088,0.0,0.0,58/97,16.50%,Cellular responses to stimuli,Development and Physiology
+Stromal Cells,SARS-CoV-1 modulates host translation machinery,0.7226951560825291,3.2745798788103166,0.0,0.0,29/36,19.37%,Disease,Other
+Stromal Cells,SRP-dependent cotranslational protein targeting to membrane,0.5439556606824913,3.2521507141699058,0.0,0.0,57/108,16.15%,Metabolism of proteins,Metabolism and Homeostasis
+Stromal Cells,Selenoamino acid metabolism,0.5752495386262763,3.095283386121059,0.0,0.0,58/99,16.15%,Metabolism,Metabolism and Homeostasis
+Stromal Cells,L13a-mediated translational silencing of Ceruloplasmin expression,0.48073640573474963,2.970565283630551,0.0,0.0,60/108,17.87%,Metabolism of proteins,Metabolism and Homeostasis
+Stromal Cells,SARS-CoV-2 modulates host translation machinery,0.56061106045676,2.7601484982933573,0.0,0.0,25/46,14.84%,Disease,Other
+Stromal Cells,GTP hydrolysis and joining of the 60S ribosomal subunit,0.4574017393774906,2.7173684249781864,0.0,0.0,55/109,16.15%,Metabolism of proteins,Metabolism and Homeostasis
+Stromal Cells,Cap-dependent Translation Initiation,0.412569986300413,2.6856505487321862,0.0,0.0,59/116,17.14%,Metabolism of proteins,Metabolism and Homeostasis
+Stromal Cells,Eukaryotic Translation Initiation,0.412569986300413,2.6856505487321862,0.0,0.0,59/116,17.14%,Metabolism of proteins,Metabolism and Homeostasis
+Stromal Cells,Major pathway of rRNA processing in the nucleolus and cytosol,0.3543752048034846,2.6474418468550867,0.0,0.0,73/162,16.51%,Metabolism of RNA,Metabolism and Homeostasis
+Stromal Cells,Influenza Viral RNA Transcription and Replication,0.46181890312988044,2.629828268427842,0.0,0.0,64/124,16.15%,Disease,Other
+Stromal Cells,Nonsense-Mediated Decay (NMD),0.44707839855166315,2.4790725321811995,0.0,0.0,58/112,16.15%,Metabolism of RNA,Metabolism and Homeostasis
+Stromal Cells,Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC),0.44707839855166315,2.4790725321811995,0.0,0.0,58/112,16.15%,Metabolism of RNA,Metabolism and Homeostasis
+Stromal Cells,Cellular response to starvation,0.4170122313077462,2.3245098112104103,0.0,0.0,62/130,16.50%,Cellular responses to stimuli,Development and Physiology
+Stromal Cells,"Formation of the ternary complex, and subsequently, the 43S complex",0.43146127871385814,2.216190240492282,0.0,0.0,27/50,17.87%,Metabolism of proteins,Metabolism and Homeostasis
+Stromal Cells,Influenza Infection,0.37442080926071286,1.9826960798303617,0.0,0.0,65/142,16.15%,Disease,Other
+Stromal Cells,Translation initiation complex formation,0.3499240708876969,1.8112184970802239,0.0,0.0,27/57,17.14%,Metabolism of proteins,Metabolism and Homeostasis
+Stromal Cells,"Activation of the mRNA upon binding of the cap-binding complex and eIFs, and subsequent binding to 43S",0.34416015784416226,1.7813361648375063,0.0,0.0,27/58,17.14%,Metabolism of proteins,Metabolism and Homeostasis
+Stromal Cells,Regulation of expression of SLITs and ROBOs,0.29268726197778383,1.7640753737474748,0.0,0.0,53/144,15.01%,Developmental Biology,Development and Physiology
+Stromal Cells,Ribosomal scanning and start codon recognition,0.3292893903110136,1.7297253212867705,0.0,0.0,23/57,14.84%,Metabolism of proteins,Metabolism and Homeostasis
+Stromal Cells,Interleukin-6 family signaling,0.45163468176524957,1.6959017498644844,0.0,0.0,8/16,17.23%,Immune System,Immune System
+Stromal Cells,Complement cascade,0.39086809886809154,1.592288003078781,0.0,0.0,7/20,8.20%,Immune System,Immune System
+Stromal Cells,SARS-CoV-2-host interactions,0.21403689074146326,1.1683325753234899,0.0,0.0,39/141,12.44%,Disease,Other
+Stromal Cells,Signaling by Rho GTPases,-0.3686378554021929,-1.3260408841462392,0.0,0.0,151/381,31.72%,Signal Transduction,Signaling and Communication
+Stromal Cells,"Signaling by Rho GTPases, Miro GTPases and RHOBTB3",-0.3716291753543431,-1.338213247999654,0.0,0.0,183/391,37.64%,Signal Transduction,Signaling and Communication
+Stromal Cells,RHO GTPase Effectors,-0.42101482735012197,-1.4636226739700142,0.0,0.0,70/153,31.13%,Signal Transduction,Signaling and Communication
+Stromal Cells,Muscle contraction,-0.5120543745198504,-1.6933683256143777,0.0,0.0,33/75,21.83%,Muscle contraction,Development and Physiology
+Stromal Cells,RHO GTPases activate PAKs,-0.6312808686768147,-1.699578919980454,0.0011389521640091116,0.0247919438868716,13/18,26.98%,Signal Transduction,Signaling and Communication
+Stromal Cells,Cell-extracellular matrix interactions,-0.6685025311571355,-1.772649892913668,0.0,0.0,10/17,18.17%,Cell-Cell communication,Signaling and Communication
+Stromal Cells,Smooth Muscle Contraction,-0.6766174699274498,-1.9905243708825024,0.0,0.0,19/31,20.18%,Muscle contraction,Development and Physiology

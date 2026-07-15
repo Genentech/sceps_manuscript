@@ -1,0 +1,41 @@
+TOPIC	GOBP
+1	anatomical structure development, regulation of locomotion, regulation of cell motility
+2	immune system process, regulation of immune system process, response to stimulus
+3	multicellular organism development, system development, anatomical structure development
+4	synapse, cell junction, membrane
+5	cell periphery, system development, multicellular organismal process
+6	neuron projection, cell periphery, neuron development
+7	developmental process, anatomical structure development, system development
+8	nervous system development, system development, multicellular organism development
+9	cell periphery, plasma membrane, regulation of locomotion
+10	neuron differentiation, nervous system development, neuron development
+11	cell periphery, anatomical structure morphogenesis, plasma membrane
+12	cell periphery, plasma membrane, signaling
+13	neuron projection, system development, cell periphery
+14	response to stimulus, anatomical structure morphogenesis, cell periphery
+15	cell periphery, external encapsulating structure, extracellular matrix
+16	cell periphery, developmental process, anatomical structure development
+17	system development, cell periphery, nervous system development
+18	cell communication, signaling, neuron projection
+19	multicellular organismal process, anatomical structure development, multicellular organism development
+20	immune system process, response to stimulus, regulation of immune system process
+21	cell junction, system development, cell periphery
+22	system development, generation of neurons, cell junction
+23	cell periphery, plasma membrane, neuron projection
+24	regulation of biological process, cell communication, signaling
+25	cell junction, system development, multicellular organism development
+26	cell periphery, anatomical structure development, membrane
+27	anatomical structure development, developmental process, cell periphery
+28	signaling, cell communication, multicellular organism development
+29	cell junction, cell periphery, plasma membrane
+30	cell periphery, plasma membrane, membrane
+31	cell adhesion, response to stimulus, anchoring junction
+32	cell junction, cell morphogenesis, neuron projection
+33	cell periphery, collagen-containing extracellular matrix, external encapsulating structure
+34	cell periphery, plasma membrane, locomotion
+35	response to stimulus, immune system process, intracellular signaling cassette
+36	multicellular organism development, developmental process, system development
+37	cell periphery, anatomical structure morphogenesis, system development
+38	neuron differentiation, generation of neurons, nervous system development
+39	system development, multicellular organism development, anatomical structure development
+40	cell periphery, anatomical structure morphogenesis, regulation of cell motility

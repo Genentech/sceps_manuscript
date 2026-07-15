@@ -1,0 +1,103 @@
+Cell Type,Term,ES,NES,NOM p-val,FDR,Tag %,Gene %,Topic,Pathway Theme
+Excitatory neuron,Olfactory Signaling Pathway,0.31823368517537576,1.7676845284925664,0.0,0.0,46/223,5.06%,Sensory Perception,Development and Physiology
+Excitatory neuron,Expression and translocation of olfactory receptors,0.3175661744835813,1.7271217923774322,0.0,0.0,44/216,5.06%,Sensory Perception,Development and Physiology
+Excitatory neuron,Formation of the cornified envelope,0.3167728345832391,1.5779828768090234,0.0,0.0,13/83,2.14%,Developmental Biology,Development and Physiology
+Excitatory neuron,Neuronal System,-0.3488157071488844,-1.3509322652279023,0.0,0.0,107/405,16.93%,Neuronal System,Neuronal System
+Excitatory neuron,G alpha (i) signalling events,-0.3785265110793614,-1.4588209588779275,0.0,0.0,93/294,21.17%,Signal Transduction,Signaling and Communication
+Excitatory neuron,Mitotic G2-G2/M phases,-0.4030055316278753,-1.5068365781103,0.0,0.0,73/187,29.09%,Cell Cycle,Cellular Processes
+Excitatory neuron,G2/M Transition,-0.4041373272648832,-1.5105939712180845,0.0,0.0,73/185,29.09%,Cell Cycle,Cellular Processes
+Excitatory neuron,MITF-M-regulated melanocyte development,-0.40651307314188356,-1.5121718228851562,0.0,0.0,55/148,25.67%,Developmental Biology,Development and Physiology
+Excitatory neuron,Programmed Cell Death,-0.40257936827344104,-1.5171472586374914,0.0,0.0,66/185,23.34%,Programmed Cell Death,Cellular Processes
+Excitatory neuron,L1CAM interactions,-0.4270126285719884,-1.553316063704788,0.0,0.0,31/118,16.32%,Developmental Biology,Development and Physiology
+Excitatory neuron,Factors involved in megakaryocyte development and platelet production,-0.42379252899919684,-1.5605938563680497,0.0,0.0,44/144,17.64%,Hemostasis,Metabolism and Homeostasis
+Excitatory neuron,GPCR ligand binding,-0.41768946011252456,-1.6252023348871438,0.0,0.0,162/423,23.80%,Signal Transduction,Signaling and Communication
+Excitatory neuron,Macroautophagy,-0.4538476779901535,-1.6684382876682557,0.0,0.0,59/137,28.38%,Autophagy,Cellular Processes
+Excitatory neuron,Autophagy,-0.4538967393332207,-1.6832897902223485,0.0,0.0,64/152,28.38%,Autophagy,Cellular Processes
+Excitatory neuron,Dectin-1 mediated noncanonical NF-kB signaling,-0.521058379906395,-1.690213089094734,0.0,0.0,20/48,21.96%,Immune System,Immune System
+Excitatory neuron,Interleukin-12 family signaling,-0.5101029689971865,-1.6957197459131415,0.0,0.0,22/56,15.71%,Immune System,Immune System
+Excitatory neuron,Class A/1 (Rhodopsin-like receptors),-0.44989794151229373,-1.7291857522037832,0.0,0.0,109/299,21.85%,Signal Transduction,Signaling and Communication
+Excitatory neuron,Activation of NMDA receptors and postsynaptic events,-0.49949029736591705,-1.758470020904895,0.0,0.0,30/91,16.03%,Neuronal System,Neuronal System
+Excitatory neuron,Post NMDA receptor activation events,-0.5144507742423633,-1.783689084452012,0.0,0.0,20/78,6.31%,Neuronal System,Neuronal System
+Excitatory neuron,Translocation of SLC2A4 (GLUT4) to the plasma membrane,-0.5136553986022059,-1.7864107485762573,0.0,0.0,22/70,13.06%,Vesicle-mediated transport,Cellular Processes
+Excitatory neuron,Acetylcholine Neurotransmitter Release Cycle,-0.6977990184204952,-1.7970344178028055,0.0,0.0,7/15,4.22%,Neuronal System,Neuronal System
+Excitatory neuron,The role of GTSE1 in G2/M progression after G2 checkpoint,-0.5455062481649898,-1.8305211365974328,0.0,0.0,26/63,20.44%,Cell Cycle,Cellular Processes
+Excitatory neuron,Serotonin Neurotransmitter Release Cycle,-0.6931007435195078,-1.8307211285925056,0.0,0.0,7/17,4.22%,Neuronal System,Neuronal System
+Excitatory neuron,Uptake and actions of bacterial toxins,-0.6198321740039829,-1.8352186946200493,0.0,0.0,11/29,6.82%,Disease,Other
+Excitatory neuron,Regulation of MITF-M-dependent genes involved in lysosome biogenesis and autophagy,-0.6924193750131923,-1.8471536065121572,0.0,0.0,10/16,11.42%,Developmental Biology,Development and Physiology
+Excitatory neuron,Post-chaperonin tubulin folding pathway,-0.6550683767938338,-1.8567050320170697,0.0,0.0,10/22,11.54%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Peptide ligand-binding receptors,-0.4974140879671153,-1.8638439907743731,0.0,0.0,70/180,21.81%,Signal Transduction,Signaling and Communication
+Excitatory neuron,Prefoldin mediated transfer of substrate  to CCT/TriC,-0.6392058036902113,-1.87059613772485,0.0,0.0,16/27,17.71%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Evasion by RSV of host interferon responses,-0.6404175108473902,-1.8723040853210082,0.0,0.0,6/25,2.55%,Disease,Other
+Excitatory neuron,Selective autophagy,-0.5345409100720008,-1.873622117169968,0.0,0.0,42/83,28.38%,Autophagy,Cellular Processes
+Excitatory neuron,Glutamate Neurotransmitter Release Cycle,-0.666245203124326,-1.8785963705896556,0.0,0.0,10/23,6.75%,Neuronal System,Neuronal System
+Excitatory neuron,Insulin receptor recycling,-0.642994659304866,-1.881909995165712,0.0,0.0,14/28,11.42%,Signal Transduction,Signaling and Communication
+Excitatory neuron,HSP90 chaperone cycle for steroid hormone receptors (SHR) in the presence of ligand,-0.5680547689931468,-1.882484802020323,0.0,0.0,24/55,15.65%,Cellular responses to stimuli,Development and Physiology
+Excitatory neuron,Attenuation phase,-0.6568146453401968,-1.9079066926662043,0.0,0.0,17/26,23.30%,Cellular responses to stimuli,Development and Physiology
+Excitatory neuron,Regulation of IFNA/IFNB signaling,-0.7032171765496816,-1.9219958143701907,0.0,0.0,5/19,1.18%,Immune System,Immune System
+Excitatory neuron,HSF1-dependent transactivation,-0.6352047848923519,-1.9406776946678752,0.0,0.0,23/36,23.30%,Cellular responses to stimuli,Development and Physiology
+Excitatory neuron,Gluconeogenesis,-0.6816717834539749,-1.942164246356715,0.0,0.0,11/24,8.45%,Metabolism,Metabolism and Homeostasis
+Excitatory neuron,Transferrin endocytosis and recycling,-0.6415879111918779,-1.9425489464791799,0.0,0.0,14/30,11.42%,Transport of small molecules,Cellular Processes
+Excitatory neuron,Iron uptake and transport,-0.5778987141146869,-1.9460653291627845,0.0,0.0,21/57,11.45%,Transport of small molecules,Cellular Processes
+Excitatory neuron,Microtubule-dependent trafficking of connexons from Golgi to the plasma membrane,-0.717913026580793,-1.9505945134914302,0.0,0.0,8/18,5.98%,Vesicle-mediated transport,Cellular Processes
+Excitatory neuron,Transport of connexons to the plasma membrane,-0.717913026580793,-1.9505945134914302,0.0,0.0,8/18,5.98%,Vesicle-mediated transport,Cellular Processes
+Excitatory neuron,Chaperone Mediated Autophagy,-0.7039311238081484,-1.9544540068184284,0.0,0.0,10/21,13.52%,Autophagy,Cellular Processes
+Excitatory neuron,Cooperation of Prefoldin and TriC/CCT  in actin and tubulin folding,-0.6435132139478166,-1.957902121657946,0.0,0.0,18/32,17.71%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Assembly and cell surface presentation of NMDA receptors,-0.6273201763360456,-1.9765897156631669,0.0,0.0,20/42,17.69%,Neuronal System,Neuronal System
+Excitatory neuron,RHO GTPases activate IQGAPs,-0.6624537905205173,-1.9952192801701572,0.0,0.0,15/30,16.80%,Signal Transduction,Signaling and Communication
+Excitatory neuron,Formation of tubulin folding intermediates by CCT/TriC,-0.6852416284223984,-1.9953054601505635,0.0,0.0,16/25,17.71%,Metabolism of proteins,Metabolism and Homeostasis
+Excitatory neuron,Aggrephagy,-0.647873171036633,-2.026635020462384,0.0,0.0,19/40,15.65%,Autophagy,Cellular Processes
+Excitatory neuron,Activation of AMPK downstream of NMDARs,-0.6911488981471356,-2.0305259453247917,0.0,0.0,11/27,6.31%,Neuronal System,Neuronal System
+Glia,Protein-protein interactions at synapses,0.2275521081952334,1.7023345617541488,0.0,0.0,14/87,3.12%,Neuronal System,Neuronal System
+Glia,Formation of WDR5-containing histone-modifying complexes,0.2919767441860462,1.5561666248308073,0.0,0.0,39/39,70.87%,Gene expression (Transcription),Other
+Glia,Neurexins and neuroligins,0.23934582967057785,1.5515868361582532,0.0,0.0,9/57,3.12%,Neuronal System,Neuronal System
+Glia,G alpha (i) signalling events,-0.3407442174616334,-1.374702644249124,0.0,0.0,85/249,24.86%,Signal Transduction,Signaling and Communication
+Glia,GPCR ligand binding,-0.3562913055310823,-1.4587953608538355,0.0,0.0,134/341,25.71%,Signal Transduction,Signaling and Communication
+Glia,Translation,-0.35808417194786346,-1.4698283308911395,0.0,0.0,165/274,40.60%,Metabolism of proteins,Metabolism and Homeostasis
+Glia,Eukaryotic Translation Initiation,-0.378273126927032,-1.4786035988601747,0.0,0.0,75/118,40.48%,Metabolism of proteins,Metabolism and Homeostasis
+Glia,Cap-dependent Translation Initiation,-0.378273126927032,-1.4786035988601747,0.0,0.0,75/118,40.48%,Metabolism of proteins,Metabolism and Homeostasis
+Glia,Sensory Perception,-0.37811523037050754,-1.5451331945647162,0.0,0.0,78/279,14.94%,Sensory Perception,Development and Physiology
+Glia,"Sensory perception of sweet, bitter, and umami (glutamate) taste",-0.5441575108279799,-1.7834232677030983,0.0,0.0,17/33,25.50%,Sensory Perception,Development and Physiology
+Glia,Sensory perception of taste,-0.5515776767316193,-1.8690274854232432,0.0,0.0,20/39,25.50%,Sensory Perception,Development and Physiology
+Glia,Formation of the ureteric bud,-0.6703521204957841,-1.8806874693842461,0.0,0.0,6/15,8.82%,Developmental Biology,Development and Physiology
+Glia,Olfactory Signaling Pathway,-0.5461507343321289,-2.049444150727061,0.0,0.0,35/85,14.73%,Sensory Perception,Development and Physiology
+Glia,Expression and translocation of olfactory receptors,-0.5750830089716774,-2.1422721876352773,0.0,0.0,31/78,10.09%,Sensory Perception,Development and Physiology
+Inhibitory neuron,Regulation of endogenous retroelements by KRAB-ZFP proteins,0.220555458811178,1.4180332840000387,0.0,0.0,42/49,54.18%,Gene expression (Transcription),Other
+Inhibitory neuron,G alpha (i) signalling events,-0.32093182093264366,-1.5131151734520047,0.0,0.0,73/269,16.50%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,Biological oxidations,-0.34491381374916685,-1.5910293114345397,0.0,0.0,85/188,31.40%,Metabolism,Metabolism and Homeostasis
+Inhibitory neuron,Peptide ligand-binding receptors,-0.3614466491088983,-1.6408494647278924,0.0,0.0,46/160,15.61%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,Regulation of Complement cascade,-0.44108181112983946,-1.7569446719904431,0.0,0.0,21/45,23.55%,Immune System,Immune System
+Inhibitory neuron,Ion homeostasis,-0.44282487921724945,-1.7683761574786692,0.0,0.0,31/54,31.55%,Muscle contraction,Development and Physiology
+Inhibitory neuron,Class A/1 (Rhodopsin-like receptors),-0.3881690574054709,-1.8410520150174852,0.0,0.0,87/269,16.50%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,GPCR ligand binding,-0.384917494048255,-1.8657980267074326,0.0,0.0,127/386,16.50%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,Sensory Perception,-0.3912904524799214,-1.8715085294357832,0.0,0.0,110/333,17.51%,Sensory Perception,Development and Physiology
+Inhibitory neuron,Aspirin ADME,-0.5167183645286152,-1.8771999203483571,0.0,0.0,8/32,3.21%,Drug ADME,Metabolism and Homeostasis
+Inhibitory neuron,Defensins,-0.6053410623286596,-1.900179120684225,0.0,0.0,8/16,14.03%,Immune System,Immune System
+Inhibitory neuron,Chemokine receptors bind chemokines,-0.5684343086662138,-2.108863847229698,0.0,0.0,15/34,14.84%,Signal Transduction,Signaling and Communication
+Inhibitory neuron,Olfactory Signaling Pathway,-0.4991921547772313,-2.2207743238275346,0.0,0.0,47/134,10.84%,Sensory Perception,Development and Physiology
+Inhibitory neuron,Expression and translocation of olfactory receptors,-0.505203614524995,-2.239569850070568,0.0,0.0,45/127,10.84%,Sensory Perception,Development and Physiology
+Inhibitory neuron,Antimicrobial peptides,-0.6181616729363908,-2.382886655425736,0.0,0.0,22/43,14.83%,Immune System,Immune System
+Microglia-PVM,Laminin interactions,0.4331576997777685,1.9261192241018705,0.0,0.0,10/28,8.98%,Extracellular matrix organization,Signaling and Communication
+Microglia-PVM,Integrin cell surface interactions,0.330097237020123,1.8018570607651367,0.0,0.0,17/70,6.44%,Extracellular matrix organization,Signaling and Communication
+Microglia-PVM,Regulation of MITF-M-dependent genes involved in pigmentation,0.3659573829364642,1.7968033072426766,0.0,0.0,8/38,5.97%,Developmental Biology,Development and Physiology
+Microglia-PVM,SARS-CoV-1 modulates host translation machinery,0.3839719533022678,1.7884963116128354,0.0,0.0,34/36,49.81%,Disease,Other
+Microglia-PVM,Peptide ligand-binding receptors,0.2687997951473985,1.5968517694100675,0.0,0.0,18/96,4.90%,Signal Transduction,Signaling and Communication
+Microglia-PVM,Degradation of the extracellular matrix,0.2579649949602425,1.559389896746332,0.0,0.0,25/101,8.10%,Extracellular matrix organization,Signaling and Communication
+Microglia-PVM,Extracellular matrix organization,0.21429949691223774,1.4615005922165138,0.0,0.0,45/244,7.06%,Extracellular matrix organization,Signaling and Communication
+Microglia-PVM,MITF-M-dependent gene expression,0.2327401565965622,1.3194733949133155,0.0,0.0,15/100,6.38%,Developmental Biology,Development and Physiology
+Microglia-PVM,Neuronal System,-0.35652789254397416,-1.5428841500679928,0.0,0.0,165/365,30.69%,Neuronal System,Neuronal System
+Microglia-PVM,FRS-mediated FGFR4 signaling,-0.6082330077599865,-1.7064936615623443,0.0,0.0,5/16,10.61%,Signal Transduction,Signaling and Communication
+Microglia-PVM,Class B/2 (Secretin family receptors),-0.4923455751923508,-1.7860817591322442,0.0,0.0,15/53,9.53%,Signal Transduction,Signaling and Communication
+Microglia-PVM,Activation of ATR in response to replication stress,-0.5456651642536838,-1.8422072547262205,0.0,0.0,15/37,17.22%,Cell Cycle,Cellular Processes
+Microglia-PVM,Long-term potentiation,-0.6148185734359917,-1.8681545988386234,0.0,0.0,15/23,25.07%,Neuronal System,Neuronal System
+Microglia-PVM,Activation of the pre-replicative complex,-0.5696868876717389,-1.8824795394179346,0.0,0.0,10/33,9.33%,DNA Replication,Cellular Processes
+Microglia-PVM,Cyclin A/B1/B2 associated events during G2/M transition,-0.5770572194542953,-1.910009745856294,0.0,0.0,11/29,11.94%,Cell Cycle,Cellular Processes
+Microglia-PVM,G1/S-Specific Transcription,-0.5967534086905245,-1.9152045908903113,0.0,0.0,11/28,12.70%,Cell Cycle,Cellular Processes
+Microglia-PVM,Polo-like kinase mediated events,-0.7546066201803916,-2.1558950569362154,0.0,0.0,13/16,19.40%,Cell Cycle,Cellular Processes
+Vasculature,Interleukin-10 signaling,0.43038192438301515,2.047977928947693,0.0,0.0,7/19,4.35%,Immune System,Immune System
+Vasculature,FOXO-mediated transcription of cell death genes,0.4118101715875713,1.8285070280186113,0.0,0.0,15/15,58.87%,Gene expression (Transcription),Other
+Vasculature,Signaling by CSF1 (M-CSF) in myeloid cells,0.27230519229281114,1.6305214274558604,0.0,0.0,30/30,72.83%,Immune System,Immune System
+Vasculature,Heme signaling,0.223452397011499,1.5748354797206048,0.0,0.0,37/42,52.95%,Cellular responses to stimuli,Development and Physiology
+Vasculature,TGF-beta receptor signaling activates SMADs,0.20818160687998735,1.3976627441047031,0.0,0.0,46/46,79.26%,Signal Transduction,Signaling and Communication
+Vasculature,Neuronal System,-0.3679929856830545,-1.4218884628809272,0.0,0.0,109/317,22.51%,Neuronal System,Neuronal System
+Vasculature,Metabolic disorders of biological oxidation enzymes,-0.5866035417488857,-1.7042645177727647,0.0,0.0,6/18,4.97%,Disease,Other
+Vasculature,Long-term potentiation,-0.6292012983249972,-1.8987556966968522,0.0,0.0,15/22,23.67%,Neuronal System,Neuronal System

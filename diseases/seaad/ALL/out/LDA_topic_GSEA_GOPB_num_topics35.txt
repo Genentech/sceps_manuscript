@@ -1,0 +1,36 @@
+TOPIC	GOBP
+1	anatomical structure development, system development, neurogenesis
+2	cell communication, signaling, system development
+3	response to stimulus, cell communication, signaling
+4	system development, multicellular organism development, anatomical structure development
+5	neuron development, neuron differentiation, neuron projection development
+6	anatomical structure development, system development, developmental process
+7	system development, multicellular organism development, developmental process
+8	cell communication, anatomical structure morphogenesis, anatomical structure development
+9	regulation of cell motility, regulation of locomotion, locomotion
+10	nervous system development, system development, anatomical structure development
+11	system development, multicellular organism development, anatomical structure development
+12	regulation of cell communication, regulation of signaling, anatomical structure development
+13	system development, signaling, cell communication
+14	anatomical structure development, developmental process, multicellular organism development
+15	cell communication, signaling, system development
+16	system development, multicellular organism development, cell communication
+17	nervous system development, anatomical structure development, system development
+18	system development, multicellular organism development, anatomical structure development
+19	system development, developmental process, anatomical structure development
+20	system development, nervous system development, multicellular organism development
+21	multicellular organism development, system development, anatomical structure development
+22	signaling, cell communication, system development
+23	nervous system development, multicellular organism development, system development
+24	multicellular organismal process, anatomical structure development, multicellular organism development
+25	signaling, cell communication, cell morphogenesis
+26	protein refolding, multicellular organism development, behavior
+27	anatomical structure morphogenesis, circulatory system development, response to stimulus
+28	signaling, cell communication, system development
+29	system development, multicellular organismal process, multicellular organism development
+30	locomotion, regulation of cell migration, regulation of locomotion
+31	generation of neurons, system development, neuron differentiation
+32	cell morphogenesis, anatomical structure development, system development
+33	anatomical structure morphogenesis, system development, anatomical structure development
+34	immune system process, response to stimulus, regulation of immune system process
+35	immune system process, response to stimulus, regulation of immune system process
