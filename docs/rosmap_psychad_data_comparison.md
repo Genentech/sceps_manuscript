@@ -148,8 +148,10 @@ counts only, and no donor-, library- or cell-level data.
 - The Synapse matrices contain 98.2% of the annotated nuclei, so a complete counts file can be rebuilt from them.
 - A DatasetDB copy of the atlas has the same 1,649,672 nuclei and labels as the Synapse full-atlas annotation,
   oligodendrocytes included. It stores SCTransform-corrected counts for about 20,000 genes, and exact ages at death.
-- Its raw totals (`nCount_RNA`) are about 5% below those of the Synapse matrices for every nucleus checked. This
-  suggests an ambient correction (or a gene filter) was applied after the released matrices.
+- Its raw totals (`nCount_RNA`) are a few percent below those of the Synapse matrices. This is a gene filter, not
+  a further ambient correction: the raw assay of the published Seurat objects keeps about 18,700 genes, and on those
+  genes its counts equal the Synapse matrices. Whether the Synapse matrices are themselves CellBender output is not
+  recorded in the files.
 - FASTQs on our cluster cover only 30 of the 127 libraries.
 
 **Ambient RNA.** We counted marker genes of each cell type in nuclei of the other types, with the same PsychAD
