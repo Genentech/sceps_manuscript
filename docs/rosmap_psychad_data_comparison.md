@@ -135,6 +135,36 @@ These are hypotheses suggested by the study designs, not findings:
 - **Pooling.** Both designs pool donors and report balance between pools and diagnosis, which supports
   correcting the donor × pool structure, for example by empirical Bayes shrinkage of pool effects.
 
+## Notes from our checks of the released data (2026-12-17)
+
+Unlike the rest of this document, this section reports our own checks of the released files. It gives aggregate
+counts only, and no donor-, library- or cell-level data.
+
+**Which ROSMAP release.**
+- The ROSMAP counts file used in the scEPS analyses has 1,249,227 nuclei from 437 donors in 127 libraries.
+- Its counts are identical to the per-library count matrices of the Synapse release (syn31512863).
+- But it is a subset of the 1,603,197 annotated nuclei of those donors: it has only 14 of 337,094
+  oligodendrocytes, none of 3,455 fibroblasts, and 90–100% of the other cell types.
+- The Synapse matrices contain 98.2% of the annotated nuclei, so a complete counts file can be rebuilt from them.
+- A DatasetDB copy of the atlas has the same 1,649,672 nuclei and labels as the Synapse full-atlas annotation,
+  oligodendrocytes included. It stores SCTransform-corrected counts for about 20,000 genes, and exact ages at death.
+- Its raw totals (`nCount_RNA`) are about 5% below those of the Synapse matrices for every nucleus checked. This
+  suggests an ambient correction (or a gene filter) was applied after the released matrices.
+- FASTQs on our cluster cover only 30 of the 127 libraries.
+
+**Ambient RNA.** We counted marker genes of each cell type in nuclei of the other types, with the same PsychAD
+labels in both cohorts (ROSMAP 437 donors; PsychAD MSSM 441 donors).
+- **Neuronal transcripts in glial and vascular nuclei are 3–6 times higher in ROSMAP.** The median share of UMIs is
+  0.15–0.26% in ROSMAP against 0.03–0.06% in PsychAD (Mann–Whitney p < 1e-4 for each class). The excess is largest
+  for abundant neuronal transcripts such as NRGN, SLC17A7, VSNL1, NEFL and SNAP25.
+- **Oligodendrocyte markers in other cell types are only 1.0–1.6 times higher** (2.3 times in OPCs).
+- **Mitochondrial reads are about 10 times higher in ROSMAP** (0.5–2.4% of UMIs against 0.06–0.19%).
+- **The pool explains 87–96% of donor-to-donor variation** in ROSMAP's neuronal-marker share in glia, against about
+  15% expected by chance. That is the signature of ambient RNA shared within a pool.
+
+All of this fits ROSMAP's unsorted nuclei preparation against PsychAD's sucrose gradient and FANS. ROSMAP glial
+profiles carry a pool-specific neuronal background that a per-library batch correction removes only in part.
+
 ## Gaps and inconsistencies in the published descriptions
 
 **ROSMAP**
